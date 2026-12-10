@@ -1,0 +1,1115 @@
+Script started on 2026-12-10 12:36:45+05:30 [TERM="xterm-256color" TTY="/dev/pts/0" COLUMNS="183" LINES="28"]
+[?2004h]0;heet@heet-HP-ProBook-445-G8-Notebook-PC: ~/Documents/yocto-introduction-course[01;32mheet@heet-HP-ProBook-445-G8-Notebook-PC[00m:[01;34m~/Documents/yocto-introduction-course[00m$ exit[Kt[Kmkdir [7m02-uboot[27m02-uboot
+[?2004l[?2004h]0;heet@heet-HP-ProBook-445-G8-Notebook-PC: ~/Documents/yocto-introduction-course[01;32mheet@heet-HP-ProBook-445-G8-Notebook-PC[00m:[01;34m~/Documents/yocto-introduction-course[00m$ cd 02-uboot/
+[?2004l[?2004h]0;heet@heet-HP-ProBook-445-G8-Notebook-PC: ~/Documents/yocto-introduction-course/02-uboot[01;32mheet@heet-HP-ProBook-445-G8-Notebook-PC[00m:[01;34m~/Documents/yocto-introduction-course/02-uboot[00m$ cd 02-uboot/mkdir 02-ubootexit[K[Kscript -q -f session_raw.logexit[K[82@git clone --depth=1 --branch=v2026.10 https://git.u-boot-project.org/u-boot/u-boot.g[C[C
+[?2004lCloning into 'u-boot'...
+remote: Enumerating objects: 40710, done.[K
+remote: Counting objects:   0% (1/40710)[Kremote: Counting objects:   1% (408/40710)[Kremote: Counting objects:   2% (815/40710)[Kremote: Counting objects:   3% (1222/40710)[Kremote: Counting objects:   4% (1629/40710)[Kremote: Counting objects:   5% (2036/40710)[Kremote: Counting objects:   6% (2443/40710)[Kremote: Counting objects:   7% (2850/40710)[Kremote: Counting objects:   8% (3257/40710)[Kremote: Counting objects:   9% (3664/40710)[Kremote: Counting objects:  10% (4071/40710)[Kremote: Counting objects:  11% (4479/40710)[Kremote: Counting objects:  12% (4886/40710)[Kremote: Counting objects:  13% (5293/40710)[Kremote: Counting objects:  14% (5700/40710)[Kremote: Counting objects:  15% (6107/40710)[Kremote: Counting objects:  16% (6514/40710)[Kremote: Counting objects:  17% (6921/40710)[Kremote: Counting objects:  18% (7328/40710)[Kremote: Counting objects:  19% (7735/40710)[Kremote: Counting objects:  20% (8142/40710)[Kremote: Counting objects:  21% (8550/40710)[Kremote: Counting objects:  22% (8957/40710)[Kremote: Counting objects:  23% (9364/40710)[Kremote: Counting objects:  24% (9771/40710)[Kremote: Counting objects:  25% (10178/40710)[Kremote: Counting objects:  26% (10585/40710)[Kremote: Counting objects:  27% (10992/40710)[Kremote: Counting objects:  28% (11399/40710)[Kremote: Counting objects:  29% (11806/40710)[Kremote: Counting objects:  30% (12213/40710)[Kremote: Counting objects:  31% (12621/40710)[Kremote: Counting objects:  32% (13028/40710)[Kremote: Counting objects:  33% (13435/40710)[Kremote: Counting objects:  34% (13842/40710)[Kremote: Counting objects:  35% (14249/40710)[Kremote: Counting objects:  36% (14656/40710)[Kremote: Counting objects:  37% (15063/40710)[Kremote: Counting objects:  38% (15470/40710)[Kremote: Counting objects:  39% (15877/40710)[Kremote: Counting objects:  40% (16284/40710)[Kremote: Counting objects:  41% (16692/40710)[Kremote: Counting objects:  42% (17099/40710)[Kremote: Counting objects:  43% (17506/40710)[Kremote: Counting objects:  44% (17913/40710)[Kremote: Counting objects:  45% (18320/40710)[Kremote: Counting objects:  46% (18727/40710)[Kremote: Counting objects:  47% (19134/40710)[Kremote: Counting objects:  48% (19541/40710)[Kremote: Counting objects:  49% (19948/40710)[Kremote: Counting objects:  50% (20355/40710)[Kremote: Counting objects:  51% (20763/40710)[Kremote: Counting objects:  52% (21170/40710)[Kremote: Counting objects:  53% (21577/40710)[Kremote: Counting objects:  54% (21984/40710)[Kremote: Counting objects:  55% (22391/40710)[Kremote: Counting objects:  56% (22798/40710)[Kremote: Counting objects:  57% (23205/40710)[Kremote: Counting objects:  58% (23612/40710)[Kremote: Counting objects:  59% (24019/40710)[Kremote: Counting objects:  60% (24426/40710)[Kremote: Counting objects:  61% (24834/40710)[Kremote: Counting objects:  62% (25241/40710)[Kremote: Counting objects:  63% (25648/40710)[Kremote: Counting objects:  64% (26055/40710)[Kremote: Counting objects:  65% (26462/40710)[Kremote: Counting objects:  66% (26869/40710)[Kremote: Counting objects:  67% (27276/40710)[Kremote: Counting objects:  68% (27683/40710)[Kremote: Counting objects:  69% (28090/40710)[Kremote: Counting objects:  70% (28497/40710)[Kremote: Counting objects:  71% (28905/40710)[Kremote: Counting objects:  72% (29312/40710)[Kremote: Counting objects:  73% (29719/40710)[Kremote: Counting objects:  74% (30126/40710)[Kremote: Counting objects:  75% (30533/40710)[Kremote: Counting objects:  76% (30940/40710)[Kremote: Counting objects:  77% (31347/40710)[Kremote: Counting objects:  78% (31754/40710)[Kremote: Counting objects:  79% (32161/40710)[Kremote: Counting objects:  80% (32568/40710)[Kremote: Counting objects:  81% (32976/40710)[Kremote: Counting objects:  82% (33383/40710)[Kremote: Counting objects:  83% (33790/40710)[Kremote: Counting objects:  84% (34197/40710)[Kremote: Counting objects:  85% (34604/40710)[Kremote: Counting objects:  86% (35011/40710)[Kremote: Counting objects:  87% (35418/40710)[Kremote: Counting objects:  88% (35825/40710)[Kremote: Counting objects:  89% (36232/40710)[Kremote: Counting objects:  90% (36639/40710)[Kremote: Counting objects:  91% (37047/40710)[Kremote: Counting objects:  92% (37454/40710)[Kremote: Counting objects:  93% (37861/40710)[Kremote: Counting objects:  94% (38268/40710)[Kremote: Counting objects:  95% (38675/40710)[Kremote: Counting objects:  96% (39082/40710)[Kremote: Counting objects:  97% (39489/40710)[Kremote: Counting objects:  98% (39896/40710)[Kremote: Counting objects:  99% (40303/40710)[Kremote: Counting objects: 100% (40710/40710)[Kremote: Counting objects: 100% (40710/40710), done.[K
+remote: Compressing objects:   0% (1/35801)[Kremote: Compressing objects:   1% (359/35801)[Kremote: Compressing objects:   2% (717/35801)[Kremote: Compressing objects:   3% (1075/35801)[Kremote: Compressing objects:   4% (1433/35801)[Kremote: Compressing objects:   5% (1791/35801)[Kremote: Compressing objects:   6% (2149/35801)[Kremote: Compressing objects:   7% (2507/35801)[Kremote: Compressing objects:   8% (2865/35801)[Kremote: Compressing objects:   9% (3223/35801)[Kremote: Compressing objects:  10% (3581/35801)[Kremote: Compressing objects:  11% (3939/35801)[Kremote: Compressing objects:  12% (4297/35801)[Kremote: Compressing objects:  13% (4655/35801)[Kremote: Compressing objects:  14% (5013/35801)[Kremote: Compressing objects:  15% (5371/35801)[Kremote: Compressing objects:  16% (5729/35801)[Kremote: Compressing objects:  17% (6087/35801)[Kremote: Compressing objects:  18% (6445/35801)[Kremote: Compressing objects:  19% (6803/35801)[Kremote: Compressing objects:  20% (7161/35801)[Kremote: Compressing objects:  21% (7519/35801)[Kremote: Compressing objects:  22% (7877/35801)[Kremote: Compressing objects:  23% (8235/35801)[Kremote: Compressing objects:  24% (8593/35801)[Kremote: Compressing objects:  25% (8951/35801)[Kremote: Compressing objects:  26% (9309/35801)[Kremote: Compressing objects:  27% (9667/35801)[Kremote: Compressing objects:  28% (10025/35801)[Kremote: Compressing objects:  29% (10383/35801)[Kremote: Compressing objects:  30% (10741/35801)[Kremote: Compressing objects:  31% (11099/35801)[Kremote: Compressing objects:  32% (11457/35801)[Kremote: Compressing objects:  33% (11815/35801)[Kremote: Compressing objects:  33% (12148/35801)[Kremote: Compressing objects:  34% (12173/35801)[Kremote: Compressing objects:  35% (12531/35801)[Kremote: Compressing objects:  36% (12889/35801)[Kremote: Compressing objects:  37% (13247/35801)[Kremote: Compressing objects:  38% (13605/35801)[Kremote: Compressing objects:  39% (13963/35801)[Kremote: Compressing objects:  40% (14321/35801)[Kremote: Compressing objects:  41% (14679/35801)[Kremote: Compressing objects:  42% (15037/35801)[Kremote: Compressing objects:  43% (15395/35801)[Kremote: Compressing objects:  44% (15753/35801)[Kremote: Compressing objects:  45% (16111/35801)[Kremote: Compressing objects:  46% (16469/35801)[Kremote: Compressing objects:  47% (16827/35801)[Kremote: Compressing objects:  48% (17185/35801)[Kremote: Compressing objects:  49% (17543/35801)[Kremote: Compressing objects:  50% (17901/35801)[Kremote: Compressing objects:  51% (18259/35801)[Kremote: Compressing objects:  52% (18617/35801)[Kremote: Compressing objects:  53% (18975/35801)[Kremote: Compressing objects:  54% (19333/35801)[Kremote: Compressing objects:  55% (19691/35801)[Kremote: Compressing objects:  56% (20049/35801)[Kremote: Compressing objects:  57% (20407/35801)[Kremote: Compressing objects:  58% (20765/35801)[Kremote: Compressing objects:  59% (21123/35801)[Kremote: Compressing objects:  60% (21481/35801)[Kremote: Compressing objects:  61% (21839/35801)[Kremote: Compressing objects:  62% (22197/35801)[Kremote: Compressing objects:  63% (22555/35801)[Kremote: Compressing objects:  64% (22913/35801)[Kremote: Compressing objects:  65% (23271/35801)[Kremote: Compressing objects:  66% (23629/35801)[Kremote: Compressing objects:  67% (23987/35801)[Kremote: Compressing objects:  68% (24345/35801)[Kremote: Compressing objects:  69% (24703/35801)[Kremote: Compressing objects:  70% (25061/35801)[Kremote: Compressing objects:  71% (25419/35801)[Kremote: Compressing objects:  72% (25777/35801)[Kremote: Compressing objects:  73% (26135/35801)[Kremote: Compressing objects:  74% (26493/35801)[Kremote: Compressing objects:  75% (26851/35801)[Kremote: Compressing objects:  76% (27209/35801)[Kremote: Compressing objects:  77% (27567/35801)[Kremote: Compressing objects:  78% (27925/35801)[Kremote: Compressing objects:  79% (28283/35801)[Kremote: Compressing objects:  80% (28641/35801)[Kremote: Compressing objects:  81% (28999/35801)[Kremote: Compressing objects:  81% (29184/35801)[Kremote: Compressing objects:  82% (29357/35801)[Kremote: Compressing objects:  83% (29715/35801)[Kremote: Compressing objects:  84% (30073/35801)[Kremote: Compressing objects:  85% (30431/35801)[Kremote: Compressing objects:  86% (30789/35801)[Kremote: Compressing objects:  87% (31147/35801)[Kremote: Compressing objects:  88% (31505/35801)[Kremote: Compressing objects:  89% (31863/35801)[Kremote: Compressing objects:  90% (32221/35801)[Kremote: Compressing objects:  91% (32579/35801)[Kremote: Compressing objects:  92% (32937/35801)[Kremote: Compressing objects:  93% (33295/35801)[Kremote: Compressing objects:  94% (33653/35801)[Kremote: Compressing objects:  95% (34011/35801)[Kremote: Compressing objects:  96% (34369/35801)[Kremote: Compressing objects:  97% (34727/35801)[Kremote: Compressing objects:  98% (35085/35801)[Kremote: Compressing objects:  99% (35443/35801)[Kremote: Compressing objects: 100% (35801/35801)[Kremote: Compressing objects: 100% (35801/35801), done.[K
+Receiving objects:   0% (1/40710)Receiving objects:   1% (408/40710)Receiving objects:   2% (815/40710), 195.94 KiB | 292.00 KiB/sReceiving objects:   2% (1139/40710), 195.94 KiB | 292.00 KiB/sReceiving objects:   3% (1222/40710), 195.94 KiB | 292.00 KiB/sReceiving objects:   4% (1629/40710), 451.86 KiB | 335.00 KiB/sReceiving objects:   5% (2036/40710), 451.86 KiB | 335.00 KiB/sReceiving objects:   5% (2164/40710), 643.79 KiB | 321.00 KiB/sReceiving objects:   5% (2416/40710), 963.69 KiB | 292.00 KiB/sReceiving objects:   6% (2443/40710), 963.69 KiB | 292.00 KiB/sReceiving objects:   7% (2850/40710), 1.13 MiB | 291.00 KiB/s  Receiving objects:   7% (2896/40710), 1.13 MiB | 291.00 KiB/sReceiving objects:   7% (3018/40710), 1.32 MiB | 287.00 KiB/sReceiving objects:   8% (3257/40710), 1.44 MiB | 275.00 KiB/sReceiving objects:   8% (3326/40710), 1.63 MiB | 277.00 KiB/sReceiving objects:   8% (3572/40710), 1.94 MiB | 258.00 KiB/sReceiving objects:   9% (3664/40710), 1.94 MiB | 258.00 KiB/sReceiving objects:   9% (3747/40710), 2.13 MiB | 255.00 KiB/sReceiving objects:  10% (4071/40710), 2.25 MiB | 253.00 KiB/sReceiving objects:  10% (4140/40710), 2.25 MiB | 253.00 KiB/sReceiving objects:  10% (4397/40710), 2.69 MiB | 263.00 KiB/sReceiving objects:  11% (4479/40710), 2.69 MiB | 263.00 KiB/sReceiving objects:  11% (4697/40710), 2.82 MiB | 252.00 KiB/sReceiving objects:  11% (4833/40710), 3.19 MiB | 264.00 KiB/sReceiving objects:  12% (4886/40710), 3.19 MiB | 264.00 KiB/sReceiving objects:  12% (5017/40710), 3.38 MiB | 264.00 KiB/sReceiving objects:  13% (5293/40710), 3.50 MiB | 264.00 KiB/sReceiving objects:  13% (5609/40710), 3.75 MiB | 277.00 KiB/sReceiving objects:  14% (5700/40710), 3.75 MiB | 277.00 KiB/sReceiving objects:  14% (5833/40710), 4.00 MiB | 296.00 KiB/sReceiving objects:  14% (5946/40710), 4.32 MiB | 277.00 KiB/sReceiving objects:  15% (6107/40710), 4.32 MiB | 277.00 KiB/sReceiving objects:  15% (6201/40710), 4.44 MiB | 274.00 KiB/sReceiving objects:  15% (6374/40710), 4.75 MiB | 263.00 KiB/sReceiving objects:  16% (6514/40710), 4.94 MiB | 261.00 KiB/sReceiving objects:  16% (6823/40710), 5.38 MiB | 262.00 KiB/sReceiving objects:  17% (6921/40710), 5.50 MiB | 244.00 KiB/sReceiving objects:  17% (7085/40710), 5.50 MiB | 244.00 KiB/sReceiving objects:  17% (7320/40710), 5.88 MiB | 254.00 KiB/sReceiving objects:  18% (7328/40710), 5.88 MiB | 254.00 KiB/sReceiving objects:  18% (7560/40710), 6.06 MiB | 269.00 KiB/sReceiving objects:  19% (7735/40710), 6.25 MiB | 270.00 KiB/sReceiving objects:  19% (7819/40710), 6.50 MiB | 289.00 KiB/sReceiving objects:  19% (7985/40710), 6.63 MiB | 278.00 KiB/sReceiving objects:  20% (8142/40710), 6.75 MiB | 272.00 KiB/sReceiving objects:  20% (8187/40710), 6.94 MiB | 268.00 KiB/sReceiving objects:  20% (8473/40710), 7.13 MiB | 279.00 KiB/sReceiving objects:  21% (8550/40710), 7.13 MiB | 279.00 KiB/sReceiving objects:  21% (8775/40710), 7.44 MiB | 271.00 KiB/sReceiving objects:  21% (8948/40710), 7.69 MiB | 277.00 KiB/sReceiving objects:  22% (8957/40710), 7.69 MiB | 277.00 KiB/sReceiving objects:  22% (9016/40710), 8.00 MiB | 259.00 KiB/sReceiving objects:  22% (9110/40710), 8.19 MiB | 270.00 KiB/sReceiving objects:  23% (9364/40710), 8.44 MiB | 289.00 KiB/sReceiving objects:  23% (9572/40710), 8.69 MiB | 296.00 KiB/sReceiving objects:  24% (9771/40710), 8.69 MiB | 296.00 KiB/sReceiving objects:  24% (9775/40710), 8.81 MiB | 283.00 KiB/sReceiving objects:  24% (9994/40710), 9.00 MiB | 288.00 KiB/sReceiving objects:  24% (10093/40710), 9.31 MiB | 270.00 KiB/sReceiving objects:  24% (10096/40710), 9.56 MiB | 278.00 KiB/sReceiving objects:  24% (10105/40710), 9.69 MiB | 257.00 KiB/sReceiving objects:  25% (10178/40710), 9.88 MiB | 256.00 KiB/sReceiving objects:  25% (10215/40710), 9.88 MiB | 256.00 KiB/sReceiving objects:  26% (10585/40710), 10.13 MiB | 251.00 KiB/sReceiving objects:  26% (10645/40710), 10.31 MiB | 241.00 KiB/sReceiving objects:  27% (10992/40710), 10.31 MiB | 241.00 KiB/sReceiving objects:  27% (11253/40710), 10.56 MiB | 255.00 KiB/sReceiving objects:  28% (11399/40710), 10.56 MiB | 255.00 KiB/sReceiving objects:  28% (11542/40710), 10.94 MiB | 259.00 KiB/sReceiving objects:  28% (11797/40710), 11.13 MiB | 268.00 KiB/sReceiving objects:  29% (11806/40710), 11.13 MiB | 268.00 KiB/sReceiving objects:  30% (12213/40710), 11.25 MiB | 257.00 KiB/sReceiving objects:  30% (12216/40710), 11.25 MiB | 257.00 KiB/sReceiving objects:  31% (12621/40710), 11.50 MiB | 285.00 KiB/sReceiving objects:  31% (12621/40710), 11.69 MiB | 285.00 KiB/sReceiving objects:  32% (13028/40710), 11.88 MiB | 284.00 KiB/sReceiving objects:  32% (13135/40710), 11.88 MiB | 284.00 KiB/sReceiving objects:  33% (13435/40710), 12.06 MiB | 288.00 KiB/sReceiving objects:  33% (13587/40710), 12.25 MiB | 283.00 KiB/sReceiving objects:  34% (13842/40710), 12.25 MiB | 283.00 KiB/sReceiving objects:  34% (13968/40710), 12.44 MiB | 283.00 KiB/sReceiving objects:  35% (14249/40710), 12.62 MiB | 280.00 KiB/sReceiving objects:  35% (14385/40710), 12.81 MiB | 282.00 KiB/sReceiving objects:  35% (14500/40710), 13.00 MiB | 295.00 KiB/sReceiving objects:  35% (14627/40710), 13.37 MiB | 290.00 KiB/sReceiving objects:  36% (14656/40710), 13.37 MiB | 290.00 KiB/sReceiving objects:  36% (14786/40710), 13.56 MiB | 291.00 KiB/sReceiving objects:  36% (14833/40710), 13.94 MiB | 290.00 KiB/sReceiving objects:  37% (15063/40710), 14.12 MiB | 291.00 KiB/sReceiving objects:  37% (15158/40710), 14.12 MiB | 291.00 KiB/sReceiving objects:  38% (15470/40710), 14.31 MiB | 298.00 KiB/sReceiving objects:  39% (15877/40710), 14.50 MiB | 297.00 KiB/sReceiving objects:  39% (15898/40710), 14.50 MiB | 297.00 KiB/sReceiving objects:  40% (16284/40710), 14.69 MiB | 291.00 KiB/sReceiving objects:  40% (16290/40710), 14.69 MiB | 291.00 KiB/sReceiving objects:  40% (16641/40710), 15.00 MiB | 283.00 KiB/sReceiving objects:  41% (16692/40710), 15.00 MiB | 283.00 KiB/sReceiving objects:  41% (16956/40710), 15.44 MiB | 295.00 KiB/sReceiving objects:  41% (17076/40710), 15.62 MiB | 296.00 KiB/sReceiving objects:  42% (17099/40710), 15.62 MiB | 296.00 KiB/sReceiving objects:  42% (17115/40710), 15.94 MiB | 282.00 KiB/sReceiving objects:  42% (17182/40710), 16.12 MiB | 283.00 KiB/sReceiving objects:  42% (17228/40710), 16.50 MiB | 286.00 KiB/sReceiving objects:  43% (17506/40710), 16.69 MiB | 291.00 KiB/sReceiving objects:  43% (17537/40710), 16.69 MiB | 291.00 KiB/sReceiving objects:  43% (17727/40710), 17.00 MiB | 269.00 KiB/sReceiving objects:  43% (17870/40710), 17.19 MiB | 267.00 KiB/sReceiving objects:  44% (17913/40710), 17.31 MiB | 260.00 KiB/sReceiving objects:  44% (17983/40710), 17.50 MiB | 271.00 KiB/sReceiving objects:  44% (18110/40710), 17.69 MiB | 271.00 KiB/sReceiving objects:  44% (18238/40710), 18.06 MiB | 271.00 KiB/sReceiving objects:  45% (18320/40710), 18.06 MiB | 271.00 KiB/sReceiving objects:  45% (18373/40710), 18.25 MiB | 274.00 KiB/sReceiving objects:  45% (18518/40710), 18.69 MiB | 288.00 KiB/sReceiving objects:  45% (18650/40710), 18.87 MiB | 285.00 KiB/sReceiving objects:  45% (18712/40710), 19.00 MiB | 283.00 KiB/sReceiving objects:  46% (18727/40710), 19.00 MiB | 283.00 KiB/sReceiving objects:  46% (18829/40710), 19.31 MiB | 266.00 KiB/sReceiving objects:  46% (18965/40710), 19.50 MiB | 260.00 KiB/sReceiving objects:  46% (19043/40710), 19.94 MiB | 266.00 KiB/sReceiving objects:  47% (19134/40710), 20.12 MiB | 258.00 KiB/sReceiving objects:  47% (19135/40710), 20.12 MiB | 258.00 KiB/sReceiving objects:  47% (19173/40710), 20.37 MiB | 266.00 KiB/sReceiving objects:  47% (19227/40710), 20.68 MiB | 263.00 KiB/sReceiving objects:  47% (19331/40710), 20.87 MiB | 263.00 KiB/sReceiving objects:  47% (19381/40710), 21.00 MiB | 262.00 KiB/sReceiving objects:  47% (19484/40710), 21.43 MiB | 258.00 KiB/sReceiving objects:  48% (19541/40710), 21.43 MiB | 258.00 KiB/sReceiving objects:  48% (19605/40710), 21.62 MiB | 257.00 KiB/sReceiving objects:  48% (19744/40710), 22.00 MiB | 254.00 KiB/sReceiving objects:  48% (19834/40710), 22.18 MiB | 257.00 KiB/sReceiving objects:  48% (19881/40710), 22.37 MiB | 263.00 KiB/sReceiving objects:  49% (19948/40710), 22.56 MiB | 268.00 KiB/sReceiving objects:  49% (20095/40710), 22.87 MiB | 286.00 KiB/sReceiving objects:  49% (20154/40710), 23.06 MiB | 277.00 KiB/sReceiving objects:  49% (20187/40710), 23.31 MiB | 275.00 KiB/sReceiving objects:  49% (20217/40710), 23.56 MiB | 279.00 KiB/sReceiving objects:  49% (20275/40710), 23.75 MiB | 278.00 KiB/sReceiving objects:  50% (20355/40710), 23.93 MiB | 284.00 KiB/sReceiving objects:  50% (20482/40710), 24.12 MiB | 285.00 KiB/sReceiving objects:  50% (20611/40710), 24.31 MiB | 286.00 KiB/sReceiving objects:  50% (20692/40710), 24.68 MiB | 273.00 KiB/sReceiving objects:  51% (20763/40710), 24.68 MiB | 273.00 KiB/sReceiving objects:  51% (20849/40710), 24.87 MiB | 276.00 KiB/sReceiving objects:  51% (20919/40710), 25.18 MiB | 266.00 KiB/sReceiving objects:  51% (21015/40710), 25.37 MiB | 267.00 KiB/sReceiving objects:  51% (21116/40710), 25.81 MiB | 275.00 KiB/sReceiving objects:  51% (21167/40710), 26.06 MiB | 280.00 KiB/sReceiving objects:  52% (21170/40710), 26.06 MiB | 280.00 KiB/sReceiving objects:  52% (21259/40710), 26.25 MiB | 279.00 KiB/sReceiving objects:  52% (21412/40710), 26.56 MiB | 271.00 KiB/sReceiving objects:  53% (21577/40710), 26.56 MiB | 271.00 KiB/sReceiving objects:  53% (21753/40710), 26.75 MiB | 272.00 KiB/sReceiving objects:  54% (21984/40710), 26.93 MiB | 280.00 KiB/sReceiving objects:  54% (22081/40710), 26.93 MiB | 280.00 KiB/sReceiving objects:  55% (22391/40710), 27.25 MiB | 269.00 KiB/sReceiving objects:  55% (22446/40710), 27.25 MiB | 269.00 KiB/sReceiving objects:  55% (22672/40710), 27.43 MiB | 258.00 KiB/sReceiving objects:  56% (22798/40710), 27.56 MiB | 242.00 KiB/sReceiving objects:  56% (23044/40710), 27.81 MiB | 258.00 KiB/sReceiving objects:  57% (23205/40710), 27.81 MiB | 258.00 KiB/sReceiving objects:  57% (23509/40710), 28.06 MiB | 269.00 KiB/sReceiving objects:  58% (23612/40710), 28.24 MiB | 277.00 KiB/sReceiving objects:  58% (23823/40710), 28.43 MiB | 277.00 KiB/sReceiving objects:  59% (24019/40710), 28.56 MiB | 267.00 KiB/sReceiving objects:  59% (24122/40710), 28.56 MiB | 267.00 KiB/sReceiving objects:  59% (24263/40710), 28.74 MiB | 267.00 KiB/sReceiving objects:  60% (24426/40710), 28.87 MiB | 262.00 KiB/sReceiving objects:  60% (24572/40710), 29.06 MiB | 264.00 KiB/sReceiving objects:  61% (24834/40710), 29.31 MiB | 279.00 KiB/sReceiving objects:  61% (24939/40710), 29.31 MiB | 279.00 KiB/sReceiving objects:  62% (25241/40710), 29.49 MiB | 269.00 KiB/sReceiving objects:  62% (25252/40710), 29.74 MiB | 268.00 KiB/sReceiving objects:  62% (25604/40710), 29.93 MiB | 269.00 KiB/sReceiving objects:  63% (25648/40710), 29.93 MiB | 269.00 KiB/sReceiving objects:  63% (25830/40710), 30.31 MiB | 280.00 KiB/sReceiving objects:  64% (26055/40710), 30.46 MiB | 281.00 KiB/sReceiving objects:  64% (26083/40710), 30.46 MiB | 281.00 KiB/sReceiving objects:  64% (26427/40710), 30.74 MiB | 281.00 KiB/sReceiving objects:  65% (26462/40710), 30.74 MiB | 281.00 KiB/sReceiving objects:  65% (26733/40710), 30.93 MiB | 276.00 KiB/sReceiving objects:  66% (26869/40710), 31.06 MiB | 264.00 KiB/sReceiving objects:  66% (27128/40710), 31.31 MiB | 260.00 KiB/sReceiving objects:  67% (27276/40710), 31.31 MiB | 260.00 KiB/sReceiving objects:  67% (27365/40710), 31.49 MiB | 257.00 KiB/sReceiving objects:  68% (27683/40710), 31.74 MiB | 268.00 KiB/sReceiving objects:  68% (27730/40710), 31.74 MiB | 268.00 KiB/sReceiving objects:  68% (27987/40710), 32.06 MiB | 253.00 KiB/sReceiving objects:  69% (28090/40710), 32.06 MiB | 253.00 KiB/sReceiving objects:  69% (28236/40710), 32.24 MiB | 263.00 KiB/sReceiving objects:  69% (28479/40710), 32.37 MiB | 256.00 KiB/sReceiving objects:  70% (28497/40710), 32.37 MiB | 256.00 KiB/sReceiving objects:  70% (28828/40710), 32.74 MiB | 263.00 KiB/sReceiving objects:  71% (28905/40710), 32.74 MiB | 263.00 KiB/sReceiving objects:  71% (28935/40710), 32.87 MiB | 248.00 KiB/sReceiving objects:  71% (29146/40710), 33.18 MiB | 230.00 KiB/sReceiving objects:  72% (29312/40710), 33.31 MiB | 234.00 KiB/sReceiving objects:  72% (29430/40710), 33.31 MiB | 234.00 KiB/sReceiving objects:  72% (29598/40710), 33.68 MiB | 235.00 KiB/sReceiving objects:  72% (29702/40710), 33.87 MiB | 239.00 KiB/sReceiving objects:  73% (29719/40710), 33.87 MiB | 239.00 KiB/sReceiving objects:  73% (29936/40710), 33.99 MiB | 232.00 KiB/sReceiving objects:  73% (30102/40710), 34.37 MiB | 245.00 KiB/sReceiving objects:  74% (30126/40710), 34.37 MiB | 245.00 KiB/sReceiving objects:  74% (30277/40710), 34.56 MiB | 244.00 KiB/sReceiving objects:  74% (30377/40710), 34.87 MiB | 254.00 KiB/sReceiving objects:  74% (30525/40710), 34.99 MiB | 246.00 KiB/sReceiving objects:  75% (30533/40710), 34.99 MiB | 246.00 KiB/sReceiving objects:  75% (30747/40710), 35.43 MiB | 262.00 KiB/sReceiving objects:  75% (30934/40710), 35.62 MiB | 267.00 KiB/sReceiving objects:  76% (30940/40710), 35.62 MiB | 267.00 KiB/sReceiving objects:  76% (31078/40710), 35.80 MiB | 260.00 KiB/sReceiving objects:  76% (31318/40710), 36.12 MiB | 254.00 KiB/sReceiving objects:  77% (31347/40710), 36.12 MiB | 254.00 KiB/sReceiving objects:  77% (31622/40710), 36.43 MiB | 258.00 KiB/sReceiving objects:  78% (31754/40710), 36.43 MiB | 258.00 KiB/sReceiving objects:  78% (31892/40710), 36.62 MiB | 270.00 KiB/sReceiving objects:  78% (31995/40710), 36.80 MiB | 258.00 KiB/sReceiving objects:  79% (32161/40710), 37.12 MiB | 252.00 KiB/sReceiving objects:  79% (32165/40710), 37.12 MiB | 252.00 KiB/sReceiving objects:  79% (32367/40710), 37.55 MiB | 280.00 KiB/sReceiving objects:  79% (32473/40710), 37.80 MiB | 286.00 KiB/sReceiving objects:  80% (32568/40710), 37.80 MiB | 286.00 KiB/sReceiving objects:  80% (32625/40710), 38.05 MiB | 295.00 KiB/sReceiving objects:  80% (32822/40710), 38.37 MiB | 289.00 KiB/sReceiving objects:  80% (32915/40710), 38.55 MiB | 290.00 KiB/sReceiving objects:  81% (32976/40710), 38.74 MiB | 287.00 KiB/sReceiving objects:  81% (33058/40710), 38.93 MiB | 294.00 KiB/sReceiving objects:  81% (33274/40710), 39.12 MiB | 284.00 KiB/sReceiving objects:  81% (33377/40710), 39.24 MiB | 272.00 KiB/sReceiving objects:  82% (33383/40710), 39.24 MiB | 272.00 KiB/sReceiving objects:  82% (33514/40710), 39.62 MiB | 246.00 KiB/sReceiving objects:  82% (33743/40710), 39.80 MiB | 256.00 KiB/sReceiving objects:  83% (33790/40710), 39.99 MiB | 260.00 KiB/sReceiving objects:  83% (33979/40710), 40.18 MiB | 261.00 KiB/sReceiving objects:  84% (34197/40710), 40.37 MiB | 262.00 KiB/sReceiving objects:  84% (34204/40710), 40.37 MiB | 262.00 KiB/sReceiving objects:  84% (34358/40710), 40.55 MiB | 260.00 KiB/sReceiving objects:  84% (34415/40710), 40.93 MiB | 266.00 KiB/sReceiving objects:  84% (34532/40710), 41.05 MiB | 261.00 KiB/sReceiving objects:  85% (34604/40710), 41.24 MiB | 258.00 KiB/sReceiving objects:  85% (34693/40710), 41.24 MiB | 258.00 KiB/sReceiving objects:  86% (35011/40710), 41.37 MiB | 248.00 KiB/sReceiving objects:  86% (35148/40710), 41.55 MiB | 244.00 KiB/sReceiving objects:  86% (35392/40710), 41.74 MiB | 239.00 KiB/sReceiving objects:  87% (35418/40710), 41.74 MiB | 239.00 KiB/sReceiving objects:  87% (35484/40710), 41.93 MiB | 240.00 KiB/sReceiving objects:  87% (35623/40710), 42.18 MiB | 222.00 KiB/sReceiving objects:  87% (35772/40710), 42.37 MiB | 216.00 KiB/sReceiving objects:  88% (35825/40710), 42.37 MiB | 216.00 KiB/sReceiving objects:  88% (35886/40710), 42.55 MiB | 223.00 KiB/sReceiving objects:  88% (36052/40710), 42.93 MiB | 232.00 KiB/sReceiving objects:  88% (36196/40710), 43.12 MiB | 233.00 KiB/sReceiving objects:  89% (36232/40710), 43.12 MiB | 233.00 KiB/sReceiving objects:  89% (36293/40710), 43.30 MiB | 235.00 KiB/sReceiving objects:  89% (36390/40710), 43.61 MiB | 234.00 KiB/sReceiving objects:  89% (36473/40710), 43.80 MiB | 238.00 KiB/sReceiving objects:  89% (36604/40710), 43.93 MiB | 236.00 KiB/sReceiving objects:  90% (36639/40710), 43.93 MiB | 236.00 KiB/sReceiving objects:  90% (36777/40710), 44.24 MiB | 239.00 KiB/sReceiving objects:  90% (36913/40710), 44.55 MiB | 233.00 KiB/sReceiving objects:  90% (36948/40710), 44.74 MiB | 232.00 KiB/sReceiving objects:  90% (37011/40710), 44.93 MiB | 230.00 KiB/sReceiving objects:  91% (37047/40710), 45.18 MiB | 249.00 KiB/sReceiving objects:  91% (37089/40710), 45.30 MiB | 243.00 KiB/sReceiving objects:  91% (37169/40710), 45.49 MiB | 249.00 KiB/sReceiving objects:  91% (37206/40710), 45.61 MiB | 240.00 KiB/sReceiving objects:  91% (37329/40710), 45.80 MiB | 241.00 KiB/sReceiving objects:  91% (37387/40710), 46.11 MiB | 224.00 KiB/sReceiving objects:  91% (37413/40710), 46.18 MiB | 212.00 KiB/sReceiving objects:  91% (37453/40710), 46.36 MiB | 211.00 KiB/sReceiving objects:  92% (37454/40710), 46.36 MiB | 211.00 KiB/sReceiving objects:  92% (37506/40710), 46.68 MiB | 202.00 KiB/sReceiving objects:  92% (37544/40710), 46.80 MiB | 196.00 KiB/sReceiving objects:  92% (37577/40710), 46.99 MiB | 200.00 KiB/sReceiving objects:  92% (37621/40710), 47.30 MiB | 213.00 KiB/sReceiving objects:  92% (37678/40710), 47.49 MiB | 219.00 KiB/sReceiving objects:  92% (37694/40710), 47.68 MiB | 229.00 KiB/sReceiving objects:  92% (37845/40710), 48.05 MiB | 238.00 KiB/sReceiving objects:  93% (37861/40710), 48.05 MiB | 238.00 KiB/sReceiving objects:  93% (38228/40710), 48.24 MiB | 243.00 KiB/sReceiving objects:  94% (38268/40710), 48.24 MiB | 243.00 KiB/sReceiving objects:  94% (38519/40710), 48.61 MiB | 250.00 KiB/sReceiving objects:  95% (38675/40710), 48.61 MiB | 250.00 KiB/sReceiving objects:  95% (38738/40710), 48.80 MiB | 254.00 KiB/sReceiving objects:  95% (38828/40710), 49.11 MiB | 260.00 KiB/sReceiving objects:  95% (38841/40710), 49.30 MiB | 266.00 KiB/sReceiving objects:  95% (38866/40710), 49.61 MiB | 264.00 KiB/sReceiving objects:  95% (38867/40710), 49.80 MiB | 262.00 KiB/sReceiving objects:  95% (38902/40710), 49.99 MiB | 258.00 KiB/sReceiving objects:  95% (38912/40710), 50.36 MiB | 255.00 KiB/sReceiving objects:  95% (38920/40710), 50.55 MiB | 262.00 KiB/sReceiving objects:  95% (38948/40710), 50.68 MiB | 244.00 KiB/sReceiving objects:  95% (38986/40710), 51.11 MiB | 243.00 KiB/sReceiving objects:  95% (38995/40710), 51.30 MiB | 254.00 KiB/sReceiving objects:  95% (39010/40710), 51.42 MiB | 243.00 KiB/sReceiving objects:  95% (39061/40710), 51.74 MiB | 234.00 KiB/sReceiving objects:  96% (39082/40710), 51.74 MiB | 234.00 KiB/sReceiving objects:  96% (39131/40710), 51.92 MiB | 236.00 KiB/sReceiving objects:  96% (39260/40710), 52.11 MiB | 237.00 KiB/sReceiving objects:  96% (39353/40710), 52.49 MiB | 242.00 KiB/sReceiving objects:  96% (39481/40710), 52.61 MiB | 241.00 KiB/sReceiving objects:  97% (39489/40710), 52.61 MiB | 241.00 KiB/sReceiving objects:  97% (39674/40710), 52.92 MiB | 244.00 KiB/sReceiving objects:  97% (39881/40710), 53.11 MiB | 249.00 KiB/sReceiving objects:  98% (39896/40710), 53.11 MiB | 249.00 KiB/sReceiving objects:  98% (40012/40710), 53.49 MiB | 256.00 KiB/sReceiving objects:  99% (40303/40710), 53.49 MiB | 256.00 KiB/sReceiving objects:  99% (40466/40710), 53.61 MiB | 245.00 KiB/sReceiving objects:  99% (40539/40710), 53.80 MiB | 241.00 KiB/sReceiving objects:  99% (40628/40710), 54.11 MiB | 240.00 KiB/sremote: Total 40710 (delta 7254), reused 21773 (delta 4335), pack-reused 0 (from 0)[K
+Receiving objects: 100% (40710/40710), 54.11 MiB | 240.00 KiB/sReceiving objects: 100% (40710/40710), 54.32 MiB | 261.00 KiB/s, done.
+Resolving deltas:   0% (0/7254)Resolving deltas:   1% (73/7254)Resolving deltas:   2% (146/7254)Resolving deltas:   3% (218/7254)Resolving deltas:   4% (291/7254)Resolving deltas:   5% (363/7254)Resolving deltas:   6% (437/7254)Resolving deltas:   7% (508/7254)Resolving deltas:   8% (581/7254)Resolving deltas:   9% (653/7254)Resolving deltas:  10% (727/7254)Resolving deltas:  11% (801/7254)Resolving deltas:  12% (872/7254)Resolving deltas:  13% (944/7254)Resolving deltas:  14% (1016/7254)Resolving deltas:  15% (1089/7254)Resolving deltas:  16% (1163/7254)Resolving deltas:  17% (1234/7254)Resolving deltas:  18% (1306/7254)Resolving deltas:  19% (1379/7254)Resolving deltas:  20% (1451/7254)Resolving deltas:  21% (1524/7254)Resolving deltas:  22% (1596/7254)Resolving deltas:  23% (1670/7254)Resolving deltas:  24% (1742/7254)Resolving deltas:  25% (1814/7254)Resolving deltas:  26% (1888/7254)Resolving deltas:  27% (1959/7254)Resolving deltas:  28% (2032/7254)Resolving deltas:  29% (2104/7254)Resolving deltas:  30% (2177/7254)Resolving deltas:  31% (2249/7254)Resolving deltas:  32% (2322/7254)Resolving deltas:  33% (2396/7254)Resolving deltas:  34% (2467/7254)Resolving deltas:  35% (2539/7254)Resolving deltas:  36% (2612/7254)Resolving deltas:  37% (2684/7254)Resolving deltas:  38% (2757/7254)Resolving deltas:  39% (2830/7254)Resolving deltas:  40% (2902/7254)Resolving deltas:  41% (2976/7254)Resolving deltas:  42% (3047/7254)Resolving deltas:  43% (3120/7254)Resolving deltas:  44% (3192/7254)Resolving deltas:  45% (3266/7254)Resolving deltas:  46% (3337/7254)Resolving deltas:  47% (3410/7254)Resolving deltas:  48% (3482/7254)Resolving deltas:  49% (3556/7254)Resolving deltas:  50% (3627/7254)Resolving deltas:  51% (3700/7254)Resolving deltas:  52% (3774/7254)Resolving deltas:  53% (3845/7254)Resolving deltas:  54% (3918/7254)Resolving deltas:  55% (3991/7254)Resolving deltas:  56% (4063/7254)Resolving deltas:  57% (4135/7254)Resolving deltas:  58% (4208/7254)Resolving deltas:  59% (4280/7254)Resolving deltas:  60% (4353/7254)Resolving deltas:  61% (4427/7254)Resolving deltas:  62% (4498/7254)Resolving deltas:  63% (4571/7254)Resolving deltas:  64% (4643/7254)Resolving deltas:  65% (4716/7254)Resolving deltas:  66% (4788/7254)Resolving deltas:  67% (4862/7254)Resolving deltas:  68% (4933/7254)Resolving deltas:  69% (5007/7254)Resolving deltas:  70% (5078/7254)Resolving deltas:  71% (5151/7254)Resolving deltas:  72% (5223/7254)Resolving deltas:  73% (5297/7254)Resolving deltas:  74% (5369/7254)Resolving deltas:  75% (5441/7254)Resolving deltas:  76% (5514/7254)Resolving deltas:  77% (5587/7254)Resolving deltas:  78% (5659/7254)Resolving deltas:  79% (5731/7254)Resolving deltas:  80% (5804/7254)Resolving deltas:  81% (5877/7254)Resolving deltas:  82% (5949/7254)Resolving deltas:  83% (6021/7254)Resolving deltas:  84% (6094/7254)Resolving deltas:  85% (6166/7254)Resolving deltas:  86% (6240/7254)Resolving deltas:  87% (6311/7254)Resolving deltas:  88% (6384/7254)Resolving deltas:  89% (6457/7254)Resolving deltas:  90% (6529/7254)Resolving deltas:  91% (6602/7254)Resolving deltas:  92% (6675/7254)Resolving deltas:  93% (6747/7254)Resolving deltas:  94% (6819/7254)Resolving deltas:  95% (6892/7254)Resolving deltas:  96% (6965/7254)Resolving deltas:  97% (7037/7254)Resolving deltas:  98% (7109/7254)Resolving deltas:  99% (7182/7254)Resolving deltas: 100% (7254/7254)Resolving deltas: 100% (7254/7254), done.
+warning: refs/tags/v2026.10 a58e2b7af42c179ace2c6210de0a219fa3f3cf3c is not a commit!
+Note: switching to '5508406582f6f7120dce0c4b3059819a41788db2'.
+
+You are in 'detached HEAD' state. You can look around, make experimental
+changes and commit them, and you can discard any commits you make in this
+state without impacting any branches by switching back to a branch.
+
+If you want to create a new branch to retain commits you create, you may
+do so (now or later) by using -c with the switch command. Example:
+
+  git switch -c <new-branch-name>
+
+Or undo this operation with:
+
+  git switch -
+
+Turn off this advice by setting config variable advice.detachedHead to false
+
+Updating files:  50% (19251/38480)Updating files:  51% (19625/38480)Updating files:  52% (20010/38480)Updating files:  53% (20395/38480)Updating files:  54% (20780/38480)Updating files:  55% (21164/38480)Updating files:  56% (21549/38480)Updating files:  57% (21934/38480)Updating files:  58% (22319/38480)Updating files:  59% (22704/38480)Updating files:  60% (23088/38480)Updating files:  61% (23473/38480)Updating files:  62% (23858/38480)Updating files:  63% (24243/38480)Updating files:  64% (24628/38480)Updating files:  65% (25012/38480)Updating files:  66% (25397/38480)Updating files:  67% (25782/38480)Updating files:  68% (26167/38480)Updating files:  69% (26552/38480)Updating files:  70% (26936/38480)Updating files:  71% (27321/38480)Updating files:  72% (27706/38480)Updating files:  73% (28091/38480)Updating files:  74% (28476/38480)Updating files:  75% (28860/38480)Updating files:  76% (29245/38480)Updating files:  77% (29630/38480)Updating files:  78% (30015/38480)Updating files:  79% (30400/38480)Updating files:  80% (30784/38480)Updating files:  81% (31169/38480)Updating files:  82% (31554/38480)Updating files:  83% (31939/38480)Updating files:  84% (32324/38480)Updating files:  85% (32708/38480)Updating files:  86% (33093/38480)Updating files:  87% (33478/38480)Updating files:  88% (33863/38480)Updating files:  89% (34248/38480)Updating files:  90% (34632/38480)Updating files:  91% (35017/38480)Updating files:  92% (35402/38480)Updating files:  93% (35787/38480)Updating files:  94% (36172/38480)Updating files:  95% (36556/38480)Updating files:  96% (36941/38480)Updating files:  97% (37326/38480)Updating files:  97% (37388/38480)Updating files:  98% (37711/38480)Updating files:  99% (38096/38480)Updating files: 100% (38480/38480)Updating files: 100% (38480/38480), done.
+[?2004h]0;heet@heet-HP-ProBook-445-G8-Notebook-PC: ~/Documents/yocto-introduction-course/02-uboot[01;32mheet@heet-HP-ProBook-445-G8-Notebook-PC[00m:[01;34m~/Documents/yocto-introduction-course/02-uboot[00m$ cd u-boot/
+[?2004l[?2004h]0;heet@heet-HP-ProBook-445-G8-Notebook-PC: ~/Documents/yocto-introduction-course/02-uboot/u-boot[01;32mheet@heet-HP-ProBook-445-G8-Notebook-PC[00m:[01;34m~/Documents/yocto-introduction-course/02-uboot/u-boot[00m$ ls
+[?2004l[0m[01;36mCOPYING[0m  Kconfig   MAINTAINERS  README  [01;34march[0m   [01;34mboot[0m  [01;34mcommon[0m     [01;34mconfigs[0m  [01;34mdoc[0m      [01;34mdts[0m  [01;34mexamples[0m  [01;34minclude[0m  [01;34mnet[0m   [01;34mscripts[0m  [01;34mtools[0m
+Kbuild   [01;34mLicenses[0m  Makefile     [01;34mapi[0m     [01;34mboard[0m  [01;34mcmd[0m   config.mk  [01;34mdisk[0m     [01;34mdrivers[0m  [01;34menv[0m  [01;34mfs[0m        [01;34mlib[0m      [01;34mpost[0m  [01;34mtest[0m
+[?2004h]0;heet@heet-HP-ProBook-445-G8-Notebook-PC: ~/Documents/yocto-introduction-course/02-uboot/u-boot[01;32mheet@heet-HP-ProBook-445-G8-Notebook-PC[00m:[01;34m~/Documents/yocto-introduction-course/02-uboot/u-boot[00m$ make o[KO=../build/ [7mqemu_arm64_defconfig[27mqemu_arm64_defconfig
+[?2004l  HOSTCC  scripts/basic/fixdep
+  GEN     Makefile
+  HOSTCC  scripts/kconfig/conf.o
+  YACC    scripts/kconfig/zconf.tab.[ch]
+  LEX     scripts/kconfig/zconf.lex.c
+  HOSTCC  scripts/kconfig/zconf.tab.o
+  HOSTLD  scripts/kconfig/conf
+#
+# configuration written to .config
+#
+[?2004h]0;heet@heet-HP-ProBook-445-G8-Notebook-PC: ~/Documents/yocto-introduction-course/02-uboot/u-boot[01;32mheet@heet-HP-ProBook-445-G8-Notebook-PC[00m:[01;34m~/Documents/yocto-introduction-course/02-uboot/u-boot[00m$ cd ../build/
+[?2004l[?2004h]0;heet@heet-HP-ProBook-445-G8-Notebook-PC: ~/Documents/yocto-introduction-course/02-uboot/build[01;32mheet@heet-HP-ProBook-445-G8-Notebook-PC[00m:[01;34m~/Documents/yocto-introduction-course/02-uboot/build[00m$ export CRODD[K[KSS_COM[K[K[K[K_COMPILE=aarch63-l[K[K[K4-linux-
+[?2004l[?2004h]0;heet@heet-HP-ProBook-445-G8-Notebook-PC: ~/Documents/yocto-introduction-course/02-uboot/build[01;32mheet@heet-HP-ProBook-445-G8-Notebook-PC[00m:[01;34m~/Documents/yocto-introduction-course/02-uboot/build[00m$ export ARCH=arm64
+[?2004l[?2004h]0;heet@heet-HP-ProBook-445-G8-Notebook-PC: ~/Documents/yocto-introduction-course/02-uboot/build[01;32mheet@heet-HP-ProBook-445-G8-Notebook-PC[00m:[01;34m~/Documents/yocto-introduction-course/02-uboot/build[00m$ make -j$(mp[K[Knproc)
+[?2004l  GEN     Makefile
+scripts/kconfig/conf  --syncconfig Kconfig
+  UPD     include/config.h
+  CFG     u-boot.cfg
+  GEN     include/autoconf.mk.dep
+  GEN     include/autoconf.mk
+  GEN     Makefile
+  UPD     include/generated/timestamp_autogenerated.h
+  UPD     include/generated/dt.h
+  ENVC    include/generated/env.txt
+  ENVP    include/generated/env.in
+  HOSTCC  scripts/dtc/dtc.o
+  HOSTCC  scripts/dtc/flattree.o
+  HOSTCC  scripts/dtc/fstree.o
+  HOSTCC  scripts/dtc/data.o
+  HOSTCC  scripts/dtc/livetree.o
+  HOSTCC  scripts/dtc/treesource.o
+  HOSTCC  scripts/dtc/srcpos.o
+  HOSTCC  scripts/dtc/checks.o
+  HOSTCC  scripts/dtc/util.o
+  LEX     scripts/dtc/dtc-lexer.lex.c
+  YACC    scripts/dtc/dtc-parser.tab.[ch]
+  HOSTCC  scripts/dtc/libfdt/fdt.o
+  HOSTCC  scripts/dtc/libfdt/fdt_ro.o
+  HOSTCC  scripts/dtc/libfdt/fdt_wip.o
+  HOSTCC  scripts/dtc/libfdt/fdt_sw.o
+  ENVT    include/generated/environment.h
+  HOSTCC  scripts/dtc/libfdt/fdt_rw.o
+  HOSTCC  scripts/dtc/libfdt/fdt_strerror.o
+  HOSTCC  scripts/dtc/libfdt/fdt_empty_tree.o
+  HOSTCC  scripts/dtc/libfdt/fdt_addresses.o
+  HOSTCC  scripts/dtc/libfdt/fdt_overlay.o
+  HOSTCC  scripts/dtc/libfdt/fdt_check.o
+  HOSTCC  scripts/dtc/fdtoverlay.o
+  HOSTCC  scripts/dtc/dtc-lexer.lex.o
+  HOSTCC  scripts/dtc/dtc-parser.tab.o
+  HOSTLD  scripts/dtc/fdtoverlay
+  UPD     include/config/uboot.release
+  Using /home/heet/Documents/yocto-introduction-course/02-uboot/u-boot as source for U-Boot
+  UPD     include/generated/version_autogenerated.h
+  HOSTLD  scripts/dtc/dtc
+  CC      lib/asm-offsets.s
+  CC      arch/arm/lib/asm-offsets.s
+  UPD     include/generated/asm-offsets.h
+  UPD     include/generated/generic-asm-offsets.h
+  AR      tools/built-in.a
+  HOSTCC  tools/bmp_logo
+  HOSTCC  tools/envcrc.o
+  WRAP    tools/generated/lib/crc32.c
+  WRAP    tools/generated/env/embedded.c
+  WRAP    tools/generated/lib/sha1.c
+  HOSTCC  tools/gen_eth_addr
+  HOSTCC  tools/gen_ethaddr_crc.o
+  WRAP    tools/generated/lib/crc8.c
+  HOSTCC  tools/img2srec
+  HOSTCC  tools/mkenvimage.o
+  HOSTCC  tools/os_support.o
+  HOSTCC  tools/generated/lib/crc32.o
+  HOSTCC  tools/aisimage.o
+  HOSTCC  tools/amlimage.o
+  HOSTCC  tools/atmelimage.o
+  HOSTCC  tools/fit_common.o
+  HOSTCC  tools/fit_image.o
+  HOSTCC  tools/image-host.o
+  WRAP    tools/generated/boot/image-fit.c
+  HOSTCC  tools/image-sig-host.o
+  WRAP    tools/generated/boot/image-fit-sig.c
+  WRAP    tools/generated/boot/image-cipher.c
+  WRAP    tools/generated/boot/fdt_region.c
+  WRAP    tools/generated/boot/bootm.c
+  HOSTCC  tools/default_image.o
+  WRAP    tools/generated/lib/fdtdec_common.c
+  WRAP    tools/generated/lib/fdtdec.c
+  WRAP    tools/generated/boot/image.c
+  WRAP    tools/generated/boot/image-host.c
+  HOSTCC  tools/imagetool.o
+  HOSTCC  tools/imximage.o
+  HOSTCC  tools/imx8image.o
+  HOSTCC  tools/imx8mimage.o
+  HOSTCC  tools/kwbimage.o
+  WRAP    tools/generated/lib/md5.c
+  HOSTCC  tools/mxsimage.o
+  HOSTCC  tools/lpc32xximage.o
+  HOSTCC  tools/omapimage.o
+  HOSTCC  tools/pblimage.o
+  HOSTCC  tools/pbl_crc32.o
+  HOSTCC  tools/renesas_spkgimage.o
+  LDS     u-boot.lds
+  HOSTCC  tools/sfspl.o
+  HOSTCC  tools/vybridimage.o
+  HOSTCC  tools/stm32image.o
+  WRAP    tools/generated/lib/rc4.c
+  HOSTCC  tools/rkcommon.o
+  HOSTCC  tools/rkimage.o
+  HOSTCC  tools/rksd.o
+  HOSTCC  tools/rkspi.o
+  HOSTCC  tools/socfpgaimage.o
+  HOSTCC  tools/sunxi_egon.o
+  WRAP    tools/generated/lib/crc16-ccitt.c
+  WRAP    tools/generated/lib/hash-checksum.c
+  HOSTCC  tools/generated/lib/sha1.o
+  WRAP    tools/generated/lib/sha256.c
+  WRAP    tools/generated/lib/sha256_common.c
+  WRAP    tools/generated/lib/sha512.c
+  WRAP    tools/generated/common/hash.c
+  HOSTCC  tools/ublimage.o
+  HOSTCC  tools/zynqmpimage.o
+  HOSTCC  tools/zynqimage.o
+  HOSTCC  tools/zynqmpbif.o
+  WRAP    tools/generated/lib/fdt-libcrypto.c
+  HOSTCC  tools/sunxi_toc0.o
+  HOSTCC  tools/libfdt/fdt.o
+  HOSTCC  tools/libfdt/fdt_ro.o
+  HOSTCC  tools/libfdt/fdt_wip.o
+  HOSTCC  tools/libfdt/fdt_sw.o
+  HOSTCC  tools/libfdt/fdt_rw.o
+  HOSTCC  tools/libfdt/fdt_strerror.o
+  HOSTCC  tools/libfdt/fdt_empty_tree.o
+  HOSTCC  tools/libfdt/fdt_addresses.o
+  HOSTCC  tools/libfdt/fdt_overlay.o
+  HOSTCC  tools/libfdt/fdt_check.o
+  HOSTCC  tools/gpimage.o
+  HOSTCC  tools/gpimage-common.o
+  HOSTCC  tools/mtk_image.o
+  HOSTCC  tools/mtk_nand_headers.o
+  WRAP    tools/generated/lib/ecdsa/ecdsa-libcrypto.c
+  WRAP    tools/generated/lib/rsa/rsa-sign.c
+  WRAP    tools/generated/lib/rsa/rsa-verify.c
+  WRAP    tools/generated/lib/rsa/rsa-mod-exp.c
+  WRAP    tools/generated/lib/aes/aes-encrypt.c
+  WRAP    tools/generated/lib/aes/aes-decrypt.c
+  HOSTCC  tools/dumpimage.o
+  HOSTCC  tools/generated/boot/image-fit.o
+  HOSTCC  tools/generated/boot/image-fit-sig.o
+  HOSTCC  tools/generated/boot/image-cipher.o
+  HOSTCC  tools/generated/boot/fdt_region.o
+  HOSTCC  tools/generated/boot/bootm.o
+  HOSTCC  tools/generated/lib/fdtdec_common.o
+  HOSTCC  tools/generated/lib/fdtdec.o
+  HOSTCC  tools/generated/boot/image.o
+  HOSTCC  tools/generated/boot/image-host.o
+  HOSTCC  tools/generated/lib/md5.o
+  HOSTCC  tools/generated/lib/rc4.o
+  HOSTCC  tools/generated/lib/crc16-ccitt.o
+  HOSTCC  tools/generated/lib/hash-checksum.o
+  HOSTCC  tools/generated/lib/sha256.o
+  HOSTCC  tools/generated/lib/sha256_common.o
+  HOSTCC  tools/generated/lib/sha512.o
+  HOSTCC  tools/generated/common/hash.o
+  HOSTCC  tools/generated/lib/fdt-libcrypto.o
+  HOSTCC  tools/generated/lib/ecdsa/ecdsa-libcrypto.o
+  HOSTCC  tools/generated/lib/rsa/rsa-sign.o
+  HOSTCC  tools/generated/lib/rsa/rsa-verify.o
+  HOSTCC  tools/generated/lib/rsa/rsa-mod-exp.o
+  HOSTCC  tools/generated/lib/aes/aes-encrypt.o
+  HOSTCC  tools/generated/lib/aes/aes-decrypt.o
+  HOSTCC  tools/mkimage.o
+  HOSTCC  tools/fit_info.o
+  HOSTCC  tools/fit_check_sign.o
+  HOSTCC  tools/fdt_add_pubkey.o
+  WRAP    tools/generated/boot/image-pre-load.c
+  HOSTCC  tools/preload_check_sign.o
+  HOSTCC  tools/file2include.o
+  HOSTCC  tools/proftool.o
+  WRAP    tools/generated/lib/abuf.c
+  HOSTCC  tools/relocate-rela
+  HOSTCC  tools/fdtgrep.o
+  HOSTCC  tools/spl_size_limit
+  WRAP    tools/generated/lib/uuid.c
+tools/bmp_logo --gen-info /home/heet/Documents/yocto-introduction-course/02-uboot/u-boot/tools/logos/denx.bmp > include/bmp_logo.h
+tools/bmp_logo --gen-bmp /home/heet/Documents/yocto-introduction-course/02-uboot/u-boot/tools/logos/denx.bmp > include/bmp_logo_data.h
+  HOSTCC  tools/mkeficapsule.o
+  HOSTCC  tools/generated/env/embedded.o
+  HOSTCC  tools/generated/lib/crc8.o
+  HOSTLD  tools/mkenvimage
+  HOSTCC  tools/generated/boot/image-pre-load.o
+  HOSTCC  tools/generated/lib/abuf.o
+  HOSTCC  tools/generated/lib/uuid.o
+  HOSTLD  tools/envcrc
+  HOSTLD  tools/file2include
+  HOSTLD  tools/gen_ethaddr_crc
+  HOSTLD  tools/mkeficapsule
+  HOSTLD  tools/dumpimage
+  HOSTLD  tools/mkimage
+  HOSTLD  tools/fit_info
+  HOSTLD  tools/fit_check_sign
+  HOSTLD  tools/fdt_add_pubkey
+  HOSTLD  tools/preload_check_sign
+  HOSTLD  tools/fdtgrep
+  HOSTLD  tools/proftool
+  AR      arch/arm/cpu/built-in.a
+  AS      arch/arm/cpu/armv8/start.o
+  CC      arch/arm/cpu/armv8/cpu.o
+  CC      arch/arm/cpu/armv8/generic_timer.o
+  CC      arch/arm/cpu/armv8/cache_v8.o
+  AS      arch/arm/cpu/armv8/cache.o
+  AS      arch/arm/cpu/armv8/exceptions.o
+  CC      arch/arm/cpu/armv8/exception_level.o
+  AS      arch/arm/cpu/armv8/tlb.o
+  AS      arch/arm/cpu/armv8/transition.o
+  CC      arch/arm/cpu/armv8/fwcall.o
+  CC      arch/arm/cpu/armv8/cpu-dt.o
+  AS      arch/arm/cpu/armv8/smccc-call.o
+  CC      arch/arm/cpu/armv8/sha1_ce_glue.o
+  AS      arch/arm/cpu/armv8/sha1_ce_core.o
+  CC      arch/arm/cpu/armv8/sha256_ce_glue.o
+  AR      arch/arm/lib/lib.a
+  CC      arch/arm/lib/image.o
+  AS      arch/arm/cpu/armv8/sha256_ce_core.o
+  CC      arch/arm/lib/zimage.o
+  CC      arch/arm/cpu/armv8/sysinfo.o
+  CC      arch/arm/lib/bootm.o
+  AS      arch/arm/lib/crt0_64.o
+  AS      arch/arm/lib/setjmp_aarch64.o
+  AS      arch/arm/lib/relocate_64.o
+  CC      arch/arm/lib/bootm-fdt.o
+  CC      arch/arm/lib/bdinfo.o
+  CC      board/emulation/common/qemu_mtdparts.o
+  CC      arch/arm/lib/sections.o
+  CC      board/emulation/common/qemu_dfu.o
+  CC      arch/arm/lib/stack.o
+  CC      arch/arm/lib/interrupts_64.o
+  CC      arch/arm/lib/cache.o
+  CC      arch/arm/lib/psci-dt.o
+  CC      board/emulation/qemu-arm/qemu-arm.o
+  CC      arch/arm/lib/xferlist.o
+  CC      boot/bootm.o
+  CC      boot/bootm_os.o
+  CC      boot/pxe_utils.o
+  CC      boot/image.o
+  CC      boot/image-board.o
+  CC      boot/bootdev-uclass.o
+  CC      boot/bootflow.o
+  CC      boot/bootmeth-uclass.o
+  CC      boot/bootstd-uclass.o
+  CC      boot/bootflow_menu.o
+  AR      cmd/arm/built-in.a
+  AR      board/emulation/common/built-in.a
+  CC      cmd/boot.o
+  CC      boot/bootmeth_extlinux.o
+  CC      common/init/board_init.o
+  AR      arch/arm/lib/built-in.a
+  CC      boot/bootmeth_pxe.o
+  AR      board/emulation/qemu-arm/built-in.a
+  CC      cmd/bootm.o
+  CC      common/main.o
+  AR      common/init/built-in.a
+  CC      boot/bootmeth_efi.o
+  CC      cmd/help.o
+  AR      arch/arm/cpu/armv8/built-in.a
+  CC      boot/bootmeth_qfw.o
+  CC      boot/bootmeth_script.o
+  CC      common/memtop.o
+  CC      cmd/panic.o
+  CC      disk/part.o
+  CC      common/exports.o
+  CC      common/cli_getch.o
+  CC      disk/disk-uclass.o
+  CC      disk/part_dos.o
+  CC      drivers/block/blk-uclass.o
+  CC      drivers/block/blkcache.o
+  CC      cmd/version.o
+  CC      drivers/core/device.o
+  CC      disk/part_iso.o
+  CC      boot/bootmeth_efi_mgr.o
+  CC      disk/part_efi.o
+  CC      common/cli_simple.o
+  CC      common/cli_readline.o
+  AR      drivers/usb/cdns3/built-in.a
+  CC      drivers/block/blkmap.o
+  CC      boot/fdt_support.o
+  CC      cmd/blk_common.o
+  CC      drivers/core/fdtaddr.o
+  CC      common/cli_hush.o
+  CC      drivers/block/blkmap_helper.o
+  CC      drivers/dfu/dfu.o
+  CC      cmd/bootdev.o
+  CC      drivers/core/lists.o
+  CC      drivers/core/root.o
+  CC      drivers/dfu/dfu_mtd.o
+  AR      drivers/gpio/built-in.a
+  CC      boot/image-fdt.o
+  CC      drivers/sysreset/sysreset-uclass.o
+  CC      drivers/usb/common/common.o
+  CC      drivers/sysreset/sysreset_psci.o
+  CC      cmd/bootflow.o
+  CC      drivers/dfu/dfu_ram.o
+  CC      cmd/bootmeth.o
+  CC      drivers/firmware/firmware-uclass.o
+  AR      drivers/block/built-in.a
+  CC      common/autoboot.o
+  CC      drivers/dfu/dfu_alt.o
+  AR      drivers/usb/common/built-in.a
+  CC      boot/fdt_region.o
+  CC      boot/image-fit.o
+  CC      drivers/core/uclass.o
+  AR      drivers/sysreset/built-in.a
+  CC      drivers/firmware/psci.o
+  CC      cmd/bootstd.o
+  CC      boot/image-sig.o
+  AR      disk/built-in.a
+  CC      cmd/source.o
+  CC      drivers/core/util.o
+  CC      common/version.o
+  AR      drivers/i2c/built-in.a
+  CC      cmd/bdinfo.o
+  CC      boot/image-fit-sig.o
+  AR      drivers/dfu/built-in.a
+  CC      drivers/core/tag.o
+  CC      common/board_f.o
+  AR      drivers/usb/dwc3/built-in.a
+  CC      drivers/core/device-remove.o
+  CC      common/board_r.o
+  CC      common/miiphyutil.o
+  AR      drivers/firmware/built-in.a
+  CC      drivers/input/key_matrix.o
+  CC      cmd/blkmap.o
+  AR      drivers/mtd/nand/built-in.a
+  AR      drivers/mtd/onenand/built-in.a
+  AR      drivers/usb/emul/built-in.a
+  CC      boot/expo.o
+  AR      drivers/mtd/spi/built-in.a
+  CC      drivers/mtd/mtdcore.o
+  CC      drivers/input/input.o
+  CC      cmd/bloblist.o
+  CC      common/usb.o
+  CC      drivers/input/keyboard-uclass.o
+  CC      cmd/blkcache.o
+  AR      drivers/net/airoha/built-in.a
+  CC      drivers/core/simple-bus.o
+  AR      drivers/net/mscc_eswitch/built-in.a
+  CC      drivers/pci/pci_rom.o
+  AR      drivers/net/qe/built-in.a
+  AR      drivers/net/phy/mediatek/built-in.a
+  AR      drivers/net/phy/airoha/built-in.a
+  CC      boot/scene.o
+  AR      drivers/net/phy/built-in.a
+  CC      drivers/pci/pci-uclass.o
+  AR      drivers/usb/eth/built-in.a
+  CC      drivers/core/dump.o
+  CC      cmd/bootefi.o
+  CC      drivers/pci/pci_auto.o
+  AR      drivers/power/pmic/built-in.a
+  CC      drivers/mtd/mtd_uboot.o
+  AR      drivers/net/ti/built-in.a
+  CC      drivers/net/e1000.o
+  AR      drivers/power/regulator/built-in.a
+  AR      drivers/power/built-in.a
+  CC      boot/expo_build.o
+  AR      drivers/input/built-in.a
+  CC      drivers/rng/rng-uclass.o
+  CC      drivers/rng/tpm_rng.o
+  CC      drivers/mtd/mtd-uclass.o
+  CC      drivers/usb/host/usb-uclass.o
+  CC      cmd/bootz.o
+  CC      drivers/serial/serial-uclass.o
+  AR      drivers/rng/built-in.a
+  CC      cmd/booti.o
+  CC      common/usb_hub.o
+  CC      drivers/core/of_extra.o
+  CC      drivers/mtd/mtdpart.o
+  CC      drivers/usb/host/usb_bootdev.o
+  AR      drivers/usb/isp1760/built-in.a
+  CC      common/usb_storage.o
+  CC      boot/scene_menu.o
+  CC      drivers/usb/host/ehci-hcd.o
+  CC      boot/scene_textline.o
+  CC      cmd/cls.o
+  CC      drivers/pci/pci_auto_common.o
+  CC      drivers/core/ofnode.o
+  CC      drivers/mtd/cfi_flash.o
+  CC      drivers/serial/serial_pl01x.o
+  AR      drivers/usb/mtu3/built-in.a
+  CC      drivers/usb/host/ehci-pci.o
+  CC      drivers/mtd/cfi_mtd.o
+  CC      cmd/console.o
+  CC      drivers/core/read_extra.o
+  CC      drivers/virtio/virtio-uclass.o
+  CC      cmd/date.o
+  CC      cmd/dm.o
+  CC      boot/scene_textedit.o
+  CC      drivers/core/ofnode_graph.o
+  AR      drivers/usb/musb-new/built-in.a
+  AR      drivers/usb/phy/built-in.a
+  CC      cmd/cyclic.o
+  CC      drivers/pci/pci_common.o
+  CC      boot/vbe.o
+  CC      drivers/usb/host/xhci.o
+  CC      drivers/sysinfo/sysinfo-uclass.o
+  CC      common/iomux.o
+  CC      drivers/sysinfo/smbios.o
+  AR      drivers/serial/built-in.a
+  CC      cmd/echo.o
+  CC      drivers/virtio/virtio_ring.o
+  CC      drivers/virtio/virtio_mmio.o
+  CC      common/flash.o
+  CC      drivers/pci/pcie_ecam_generic.o
+  CC      cmd/efidebug.o
+  CC      drivers/tpm/tpm-uclass.o
+  AR      drivers/usb/tcpm/built-in.a
+  CC      boot/vbe_request.o
+  CC      common/splash.o
+  CC      drivers/usb/host/xhci-mem.o
+  CC      drivers/nvme/nvme-uclass.o
+  CC      cmd/efi_common.o
+  CC      boot/vbe_simple.o
+  AR      drivers/sysinfo/built-in.a
+  CC      drivers/virtio/virtio_pci_modern.o
+  AR      drivers/pci/built-in.a
+  CC      cmd/eficonfig.o
+  CC      drivers/tpm/tpm2_tis_core.o
+  CC      common/menu.o
+  CC      drivers/nvme/nvme.o
+  CC      boot/vbe_common.o
+  CC      drivers/nvme/nvme_show.o
+  CC      drivers/nvme/nvme_pci.o
+  AR      drivers/usb/ulpi/built-in.a
+  AR      drivers/core/built-in.a
+  AR      drivers/bus/built-in.a
+  AR      drivers/video/ti/built-in.a
+  CC      boot/vbe_simple_os.o
+  CC      common/update.o
+  AR      drivers/video/imx/built-in.a
+  AR      drivers/video/bridge/built-in.a
+  AR      drivers/video/sunxi/built-in.a
+  AR      drivers/video/tegra/built-in.a
+  CC      drivers/video/backlight-uclass.o
+  AR      drivers/mtd/built-in.a
+  CC      drivers/virtio/virtio_pci_legacy.o
+  CC      drivers/tpm/tpm2_tis_mmio.o
+  CC      drivers/virtio/virtio_net.o
+  CC      drivers/ata/ahci-uclass.o
+  CC      env/embedded.o
+  CC      drivers/ata/ahci-pci.o
+  CC      drivers/usb/host/xhci-ring.o
+  CC      drivers/video/console_normal.o
+  AR      boot/built-in.a
+  AR      drivers/cache/built-in.a
+  CC      drivers/virtio/virtio_blk.o
+  AR      drivers/crypto/aes/built-in.a
+  CC      env/common.o
+  CC      drivers/crypto/rsa_mod_exp/mod_exp_uclass.o
+  CC      fs/ext4/ext4fs.o
+  CC      cmd/elf.o
+  AR      drivers/tpm/built-in.a
+  CC      fs/ext4/ext4_common.o
+  CC      drivers/ata/ahci.o
+  CC      common/usb_kbd.o
+  CC      lib/efi_driver/efi_uclass.o
+  CC      drivers/video/console_core.o
+  CC      env/env.o
+  CC      lib/efi_loader/efi_freestanding.o
+  AR      drivers/nvme/built-in.a
+  CC      cmd/exit.o
+  CC      drivers/crypto/rsa_mod_exp/mod_exp_sw.o
+  CC      drivers/virtio/virtio_rng.o
+  CC      lib/efi_selftest/efi_freestanding.o
+  CC      lib/efi_loader/helloworld.o
+  CC      lib/lzma/LzmaDec.o
+  CC      drivers/usb/host/xhci-pci.o
+  CC      drivers/ata/libata.o
+  AR      drivers/crypto/rsa_mod_exp/built-in.a
+  CC      env/attr.o
+  CC      drivers/video/video-uclass.o
+  CC      drivers/crypto/fsl/sec.o
+  CC      lib/efi_selftest/efi_selftest.o
+  CC      lib/efi_driver/efi_block_device.o
+  CC      net/arp.o
+  CC      common/bloblist.o
+  AR      drivers/virtio/built-in.a
+  CC      lib/lzma/LzmaTools.o
+  AR      drivers/crypto/fsl/built-in.a
+  CC      fs/ext4/dev.o
+  CC      env/flags.o
+  CC      net/bootp.o
+  AR      drivers/crypto/hash/built-in.a
+  CC      cmd/ext4.o
+  AR      drivers/crypto/aspeed/built-in.a
+  AS      lib/efi_loader/efi_crt0.o
+  AR      drivers/net/built-in.a
+  AR      drivers/crypto/nuvoton/built-in.a
+  CC      fs/fat/fat_write.o
+  AR      drivers/crypto/tegra/built-in.a
+  CC      lib/efi_loader/efi_reloc.o
+  AR      drivers/crypto/built-in.a
+  AR      drivers/ata/built-in.a
+  AR      drivers/usb/host/built-in.a
+  CC      lib/efi_selftest/efi_selftest_bitblt.o
+  CC      env/callback.o
+  CC      net/dns.o
+  CC      lib/libfdt/fdt.o
+  AR      fs/ext4/built-in.a
+  CC      lib/libfdt/fdt_check.o
+  AR      lib/efi_driver/built-in.a
+  CC      lib/efi_loader/efi_bootmgr.o
+  CC      drivers/misc/qfw.o
+  CC      cmd/ext2.o
+  CC      test/cmd/command.o
+  AR      test/dm/built-in.a
+  CC      drivers/misc/qfw_mmio.o
+  CC      drivers/video/vidconsole-uclass.o
+  CC      env/flash.o
+  CC      lib/efi_selftest/efi_selftest_config_table.o
+  CC      drivers/rtc/rtc-uclass.o
+  CC      test/cmd/test_echo.o
+  CC      cmd/fat.o
+  CC      common/console.o
+  CC      net/net.o
+  CC      test/cmd/exit.o
+  CC      fs/fs.o
+  AR      drivers/misc/built-in.a
+  AR      env/built-in.a
+  CC      test/lib/abuf.o
+  AR      lib/crypto/built-in.a
+  CC      test/lib/alist.o
+  CC      drivers/video/video_bmp.o
+  CC      cmd/fdt.o
+  CC      lib/libfdt/fdt_ro.o
+  CC      lib/efi_loader/efi_bootbin.o
+  CC      drivers/rtc/pl031.o
+  CC      lib/efi_selftest/efi_selftest_controllers.o
+  CC      test/cmd/bdinfo.o
+  CC      test/lib/efi_device_path.o
+  AR      drivers/rtc/built-in.a
+  CC      lib/efi_loader/efi_boottime.o
+  CC      fs/fs_internal.o
+  CC      drivers/video/panel-uclass.o
+  CC      net/ping.o
+  CC      common/dlmalloc.o
+  CC      net/tftp.o
+  CC      lib/rsa/rsa-verify.o
+  CC      lib/efi_selftest/efi_selftest_console.o
+  CC      lib/libfdt/fdt_wip.o
+  CC      lib/libfdt/fdt_strerror.o
+  AR      lib/lzma/built-in.a
+  CC      lib/efi_loader/efi_helper.o
+  TTF     drivers/video/u_boot_logo.bmp.S
+  CC      lib/rsa/rsa-mod-exp.o
+  CC      drivers/video/bochs.o
+  AS      drivers/video/u_boot_logo.bmp.o
+  CC      test/hush/if.o
+  CC      common/malloc_simple.o
+  CC      cmd/flash.o
+  CC      lib/libfdt/fdt_sw.o
+  CC      test/lib/efi_memory.o
+  CC      test/cmd/fdt.o
+  CC      test/hush/dollar.o
+  AR      drivers/video/built-in.a
+  CC      drivers/scsi/scsi.o
+  CC      test/hush/list.o
+  CC      test/hush/loop.o
+  CC      lib/efi_selftest/efi_selftest_crc32.o
+  AR      lib/rsa/built-in.a
+  CC      lib/libfdt/fdt_rw.o
+  CC      net/tcp.o
+  CC      lib/libfdt/fdt_empty_tree.o
+  CC      test/lib/hexdump.o
+  CC      common/cyclic.o
+  AR      fs/fat/built-in.a
+  AR      fs/built-in.a
+  CC      lib/efi_selftest/efi_selftest_devicepath_util.o
+  CC      cmd/fs.o
+  CC      test/boot/vbe_fixup.o
+  CC      test/lib/lmb.o
+  CC      drivers/scsi/scsi-uclass.o
+  CC      common/event.o
+  CC      cmd/itest.o
+  AR      drivers/sound/built-in.a
+  CC      lib/zlib/zlib.o
+  CC      lib/efi_loader/efi_console.o
+  CC      test/cmd/mem_copy.o
+  CC      lib/efi_selftest/efi_selftest_events.o
+  AR      test/boot/built-in.a
+  CC      net/wget.o
+  CC      drivers/scsi/scsi_bootdev.o
+  CC      lib/efi_loader/efi_device_path.o
+  CC      common/hash.o
+  AR      test/hush/built-in.a
+  CC      cmd/load.o
+  CC      lib/libfdt/fdt_addresses.o
+  CC      lib/libfdt/fdt_overlay.o
+  CC      net/eth-uclass.o
+  CC      lib/efi_selftest/efi_selftest_event_groups.o
+  AR      drivers/scsi/built-in.a
+  CC      cmd/mem.o
+  AR      drivers/spmi/built-in.a
+  AR      drivers/watchdog/built-in.a
+  AR      drivers/mailbox/built-in.a
+  AR      drivers/memory/built-in.a
+  AR      drivers/mfd/built-in.a
+  CC      lib/efi_loader/efi_device_path_to_text.o
+  AR      drivers/pwm/built-in.a
+  CC      lib/mbedtls/md5.o
+  AR      drivers/reset/built-in.a
+  CC      lib/efi_selftest/efi_selftest_miniapp_exception.o
+  CC      common/memsize.o
+  AR      drivers/iommu/built-in.a
+  AS      lib/efi_selftest/efi_crt0.o
+  AR      drivers/smem/built-in.a
+  AR      drivers/thermal/built-in.a
+  CC      common/stdio.o
+  AR      drivers/axi/built-in.a
+  CC      lib/mbedtls/sha1.o
+  AR      drivers/ufs/built-in.a
+  CC      test/cmd/part.o
+  CC      lib/efi_selftest/efi_reloc.o
+  AR      drivers/soc/built-in.a
+  CC      test/lib/longjmp.o
+  AR      drivers/built-in.a
+  AR      lib/libfdt/built-in.a
+  CC      lib/efi_loader/efi_device_path_utilities.o
+  CC      lib/charset.o
+  CC      net/eth_bootdev.o
+  CC      cmd/mii.o
+  CC      test/common/test_autoboot.o
+  CC      test/lib/initjmp.o
+  CC      lib/efi_selftest/efi_selftest_exitbootservices.o
+  CC      lib/mbedtls/sha256.o
+  CC      test/cmd/qfw.o
+  CC      test/common/cyclic.o
+  CC      test/env/cmd_ut_env.o
+  CC      common/cli.o
+  CC      test/env/attr.o
+  CC      test/common/event.o
+  CC      lib/efi_loader/efi_dt_fixup.o
+  CC      lib/mbedtls/sha512.o
+  CC      net/eth_common.o
+  CC      net/net-common.o
+  CC      lib/efi_selftest/efi_selftest_gop.o
+  CC      lib/efi_selftest/efi_selftest_miniapp_exit.o
+  CC      lib/efi_selftest/efi_selftest_loaded_image.o
+  CC      lib/mbedtls/external/mbedtls/library/platform_util.o
+  CC      test/common/cread.o
+  CC      common/command.o
+  CC      test/env/hashtable.o
+  CC      cmd/sleep.o
+  CC      lib/mbedtls/external/mbedtls/library/constant_time.o
+  CC      lib/mbedtls/external/mbedtls/library/md.o
+  CC      lib/efi_loader/efi_fdt.o
+  CC      test/common/print.o
+  CC      cmd/mtd.o
+  AR      net/built-in.a
+  CC      lib/crc8.o
+  CC      test/lib/test_print.o
+  CC      test/log/nolog_test.o
+  CC      common/s_record.o
+  CC      lib/efi_selftest/efi_selftest_manageprotocols.o
+  CC      test/test-main.o
+  AR      lib/zlib/built-in.a
+  CC      test/lib/str.o
+  CC      test/log/nolog_ndebug.o
+  CC      test/cmd/spawn.o
+  AR      test/env/built-in.a
+  CC      lib/efi_loader/efi_file.o
+  CC      lib/efi_selftest/efi_selftest_mem.o
+  CC      cmd/mtdparts.o
+  CC      lib/mbedtls/external/mbedtls/library/md5.o
+  CC      lib/fdtdec_common.o
+  CC      test/cmd_ut.o
+  CC      lib/efi_loader/efi_hii.o
+  CC      cmd/net.o
+  AR      test/log/built-in.a
+  CC      lib/efi_selftest/efi_selftest_memory.o
+  CC      common/xyzModem.o
+  CC      lib/smbios.o
+  CC      test/lib/string.o
+  CC      lib/mbedtls/external/mbedtls/library/sha1.o
+  CC      test/lib/strlcat.o
+  CC      test/ut.o
+  CC      common/qfw.o
+  AR      test/common/built-in.a
+  CC      lib/smbios-parser.o
+  CC      lib/efi_selftest/efi_selftest_open_protocol.o
+  CC      cmd/net-common.o
+  CC      lib/efi_loader/efi_hii_config.o
+  CC      lib/efi_selftest/efi_selftest_register_notify.o
+  CC      lib/ldiv.o
+  CC      test/lib/test_sha256_hmac.o
+  CC      lib/net_utils.o
+  CC      lib/efi_selftest/efi_selftest_reset.o
+  CC      lib/efi_loader/efi_image_loader.o
+  CC      cmd/nvedit.o
+  AR      common/built-in.a
+  CC      cmd/nvedit_efi.o
+  CC      cmd/part.o
+  CC      lib/efi_selftest/efi_selftest_set_virtual_address_map.o
+  CC      test/lib/test_crc8.o
+  CC      lib/rc4.o
+  CC      lib/mbedtls/external/mbedtls/library/sha256.o
+  CC      cmd/pci.o
+  CC      lib/efi_loader/efi_load_options.o
+  CC      lib/efi_loader/efi_memory.o
+  CC      lib/efi_loader/efi_root_node.o
+  CC      lib/mbedtls/external/mbedtls/library/sha512.o
+  CC      test/lib/slre.o
+  CC      cmd/pxe.o
+  LD      lib/efi_selftest/efi_selftest_miniapp_exit_efi.so
+  CC      lib/efi_selftest/efi_selftest_miniapp_return.o
+  CC      lib/list_sort.o
+  CC      lib/efi_selftest/efi_selftest_textinput.o
+  CC      test/lib/unicode.o
+  CC      test/lib/uthread.o
+  CC      test/lib/uuid.o
+  CC      lib/mbedtls/external/mbedtls/library/x509.o
+  CC      lib/efi_loader/efi_runtime.o
+  CC      lib/efi_loader/efi_setup.o
+  CC      lib/efi_selftest/efi_selftest_textinputex.o
+  CC      cmd/qfw.o
+  AR      test/cmd/built-in.a
+  CC      lib/efi_loader/efi_string.o
+  CC      cmd/nvme.o
+  AR      lib/mbedtls/built-in.a
+  CC      lib/efi_selftest/efi_selftest_textoutput.o
+  CC      lib/efi_loader/efi_unicode_collation.o
+  CC      cmd/scsi.o
+  CC      lib/efi_selftest/efi_selftest_tpl.o
+  CC      cmd/disk.o
+  CC      cmd/setexpr.o
+  CC      lib/efi_loader/efi_var_common.o
+  CC      lib/efi_loader/efi_var_mem.o
+  CC      lib/efi_selftest/efi_selftest_util.o
+  CC      lib/tpm-common.o
+  CC      lib/efi_loader/efi_variable.o
+  CC      cmd/smbios.o
+  CC      lib/efi_selftest/efi_selftest_variables_common.o
+  CC      cmd/test.o
+  CC      lib/efi_loader/efi_var_file.o
+  CC      cmd/tpm-common.o
+  CC      cmd/tpm-v1.o
+  CC      lib/tpm_api.o
+  CC      cmd/tpm-v2.o
+  CC      lib/tpm-v1.o
+  CC      lib/efi_selftest/efi_selftest_variables.o
+  CC      lib/tpm-v2.o
+  CC      lib/efi_selftest/efi_selftest_variables_runtime.o
+  CC      cmd/unlz4.o
+  CC      lib/efi_loader/efi_watchdog.o
+  CC      lib/tpm_tcg2.o
+  CC      lib/crc16.o
+  CC      lib/efi_selftest/efi_selftest_watchdog.o
+  CC      lib/efi_loader/efi_gop.o
+  CC      lib/efi_loader/efi_disk.o
+  CC      lib/efi_selftest/efi_selftest_ecpt.o
+  CC      lib/efi_loader/efi_net.o
+  CC      cmd/unzip.o
+  CC      lib/crc16-ccitt.o
+  CC      lib/hash-checksum.o
+  CC      lib/sha256_common.o
+  CC      lib/efi_loader/efi_ipconfig.o
+  CC      cmd/virtio.o
+  CC      lib/efi_selftest/efi_selftest_el.o
+  CC      cmd/lzmadec.o
+  CC      lib/efi_loader/efi_http.o
+  CC      lib/efi_selftest/efi_selftest_snp.o
+  CC      lib/efi_loader/efi_smbios.o
+  CC      cmd/usb.o
+  CC      lib/efi_loader/efi_rng.o
+  CC      lib/efi_selftest/efi_selftest_http.o
+  CC      lib/efi_selftest/efi_selftest_ipconfig.o
+  CC      lib/efi_loader/efi_tcg2.o
+  CC      lib/efi_loader/efi_load_initrd.o
+  CC      cmd/video.o
+  CC      lib/gunzip.o
+  CC      lib/lz4_wrapper.o
+  CC      lib/fdtdec.o
+  CC      lib/efi_loader/efi_conformance.o
+  CC      cmd/vbe.o
+  CC      lib/efi_selftest/efi_selftest_devicepath.o
+  CC      lib/qsort.o
+  CC      lib/efi_selftest/efi_selftest_unicode_collation.o
+  CC      lib/efi_loader/efi_debug_support.o
+  LD      lib/efi_loader/helloworld_efi.so
+  AR      test/lib/built-in.a
+  CC      cmd/ximg.o
+  AR      test/built-in.a
+  CC      lib/efi_loader/smbiosdump.o
+  CC      lib/efi_loader/initrddump.o
+  CC      lib/hashtable.o
+  CC      lib/errno.o
+  CC      cmd/dfu.o
+  CC      lib/efi_selftest/efi_selftest_hii.o
+  CC      lib/efi_selftest/efi_selftest_rng.o
+  CC      lib/efi_loader/dtbdump.o
+  CC      lib/display_options.o
+  CC      lib/efi_loader/testapp.o
+  CC      lib/efi_selftest/efi_selftest_rtc.o
+  CC      cmd/spawn.o
+  CC      lib/efi_selftest/efi_selftest_tcg2.o
+  CC      lib/crc32.o
+  CC      lib/ctype.o
+  CC      lib/efi_selftest/efi_selftest_fdt.o
+  CC      lib/efi_selftest/efi_selftest_block_device.o
+  CC      lib/div64.o
+  CC      lib/efi_selftest/efi_selftest_debug_support.o
+  CC      lib/efi_loader/dbginfodump.o
+  CC      lib/hang.o
+  OBJCOPY lib/efi_loader/helloworld.efi
+  LD      lib/efi_selftest/efi_selftest_miniapp_exception_efi.so
+  AR      cmd/built-in.a
+  CC      lib/linux_compat.o
+  OBJCOPY lib/efi_selftest/efi_selftest_miniapp_exit.efi
+  LD      lib/efi_loader/smbiosdump_efi.so
+  LD      lib/efi_selftest/efi_selftest_miniapp_return_efi.so
+  OBJCOPY lib/efi_selftest/efi_selftest_miniapp_exception.efi
+lib/efi_selftest/../../tools/file2include lib/efi_selftest/efi_selftest_miniapp_exit.efi > \
+lib/efi_selftest/efi_miniapp_file_image_exit.h
+  OBJCOPY lib/efi_selftest/efi_selftest_miniapp_return.efi
+lib/efi_selftest/../../tools/file2include lib/efi_selftest/efi_selftest_miniapp_exception.efi > \
+lib/efi_selftest/efi_miniapp_file_image_exception.h
+  CC      lib/linux_string.o
+  LD      lib/efi_loader/initrddump_efi.so
+  CC      lib/efi_selftest/efi_selftest_load_file.o
+  CC      lib/lmb.o
+  LD      lib/efi_loader/testapp_efi.so
+  CC      lib/efi_selftest/efi_selftest_loadimage.o
+  CC      lib/efi_selftest/efi_selftest_startimage_exit.o
+lib/efi_selftest/../../tools/file2include lib/efi_selftest/efi_selftest_miniapp_return.efi > \
+lib/efi_selftest/efi_miniapp_file_image_return.h
+  CC      lib/efi_selftest/efi_selftest_exception.o
+  CC      lib/membuf.o
+  OBJCOPY lib/efi_loader/smbiosdump.efi
+  OBJCOPY lib/efi_loader/initrddump.efi
+  CC      lib/efi_selftest/efi_selftest_startimage_return.o
+  CC      lib/slre.o
+  OBJCOPY lib/efi_loader/testapp.efi
+  CC      lib/string.o
+  CC      lib/tables_csum.o
+  CC      lib/time.o
+  AS      lib/efi_loader/helloworld_efi.o
+  CC      lib/hexdump.o
+  LD      lib/efi_loader/dbginfodump_efi.so
+  CC      lib/uuid.o
+  LD      lib/efi_loader/dtbdump_efi.so
+  OBJCOPY lib/efi_loader/dbginfodump.efi
+  AR      lib/efi_loader/built-in.a
+  CC      lib/rand.o
+  CC      lib/panic.o
+  OBJCOPY lib/efi_loader/dtbdump.efi
+  CC      lib/vsprintf.o
+  CC      lib/strto.o
+  CC      lib/abuf.o
+  CC      lib/alist.o
+  CC      lib/date.o
+  CC      lib/rtc-lib.o
+  AR      lib/efi_selftest/built-in.a
+  CC      lib/elf.o
+  CC      lib/uthread.o
+  AR      lib/built-in.a
+  AR      examples/built-in.a
+  LD      u-boot
+  OBJCOPY u-boot.srec
+  OBJCOPY u-boot-nodtb.bin
+  RELOC   u-boot-nodtb.bin
+  SYM     u-boot.sym
+  COPY    u-boot.bin
+  DTC     arch/arm/dts/qemu-arm.dtb
+  DTC     arch/arm/dts/qemu-arm64.dtb
+  COPY    dts/dt.dtb
+  OFCHK   .config
+[?2004h]0;heet@heet-HP-ProBook-445-G8-Notebook-PC: ~/Documents/yocto-introduction-course/02-uboot/build[01;32mheet@heet-HP-ProBook-445-G8-Notebook-PC[00m:[01;34m~/Documents/yocto-introduction-course/02-uboot/build[00m$ ls
+[?2004lMakefile    [0m[01;34march[0m   [01;34mboot[0m  [01;34mcommon[0m  [01;34mdrivers[0m  [01;34menv[0m       [01;34mfs[0m                   [01;34minclude[0m  [01;34mnet[0m      [01;36msource[0m  [01;34mtools[0m   u-boot-nodtb.bin  u-boot.cfg  u-boot.map   u-boot.sym
+System.map  [01;34mboard[0m  [01;34mcmd[0m   [01;34mdisk[0m    [01;34mdts[0m      [01;34mexamples[0m  generated_defconfig  [01;34mlib[0m      [01;34mscripts[0m  [01;34mtest[0m    [01;32mu-boot[0m  u-boot.bin        u-boot.lds  u-boot.srec
+[?2004h]0;heet@heet-HP-ProBook-445-G8-Notebook-PC: ~/Documents/yocto-introduction-course/02-uboot/build[01;32mheet@heet-HP-ProBook-445-G8-Notebook-PC[00m:[01;34m~/Documents/yocto-introduction-course/02-uboot/build[00m$ cp u-boot.bin ../final_binaries
+[?2004l[?2004h]0;heet@heet-HP-ProBook-445-G8-Notebook-PC: ~/Documents/yocto-introduction-course/02-uboot/build[01;32mheet@heet-HP-ProBook-445-G8-Notebook-PC[00m:[01;34m~/Documents/yocto-introduction-course/02-uboot/build[00m$ cp u-boot.bin ../final_binaries/
+[?2004lcp: cannot stat '../final_binaries/': Not a directory
+[?2004h]0;heet@heet-HP-ProBook-445-G8-Notebook-PC: ~/Documents/yocto-introduction-course/02-uboot/build[01;32mheet@heet-HP-ProBook-445-G8-Notebook-PC[00m:[01;34m~/Documents/yocto-introduction-course/02-uboot/build[00m$ cd ../
+[?2004l[?2004h]0;heet@heet-HP-ProBook-445-G8-Notebook-PC: ~/Documents/yocto-introduction-course/02-uboot[01;32mheet@heet-HP-ProBook-445-G8-Notebook-PC[00m:[01;34m~/Documents/yocto-introduction-course/02-uboot[00m$ mkdir final_bin[K[K[K[K_binaries/
+[?2004lmkdir: Already exists
+[?2004h]0;heet@heet-HP-ProBook-445-G8-Notebook-PC: ~/Documents/yocto-introduction-course/02-uboot[01;32mheet@heet-HP-ProBook-445-G8-Notebook-PC[00m:[01;34m~/Documents/yocto-introduction-course/02-uboot[00m$ rm -rf final_binaries 
+[?2004l[?2004h]0;heet@heet-HP-ProBook-445-G8-Notebook-PC: ~/Documents/yocto-introduction-course/02-uboot[01;32mheet@heet-HP-ProBook-445-G8-Notebook-PC[00m:[01;34m~/Documents/yocto-introduction-course/02-uboot[00m$ rm -rf final_binaries [1Pmkdir final_binaries/
+[?2004l[?2004h]0;heet@heet-HP-ProBook-445-G8-Notebook-PC: ~/Documents/yocto-introduction-course/02-uboot[01;32mheet@heet-HP-ProBook-445-G8-Notebook-PC[00m:[01;34m~/Documents/yocto-introduction-course/02-uboot[00m$ cd build/
+[?2004l[?2004h]0;heet@heet-HP-ProBook-445-G8-Notebook-PC: ~/Documents/yocto-introduction-course/02-uboot/build[01;32mheet@heet-HP-ProBook-445-G8-Notebook-PC[00m:[01;34m~/Documents/yocto-introduction-course/02-uboot/build[00m$ ls
+[?2004lMakefile    [0m[01;34march[0m   [01;34mboot[0m  [01;34mcommon[0m  [01;34mdrivers[0m  [01;34menv[0m       [01;34mfs[0m                   [01;34minclude[0m  [01;34mnet[0m      [01;36msource[0m  [01;34mtools[0m   u-boot-nodtb.bin  u-boot.cfg  u-boot.map   u-boot.sym
+System.map  [01;34mboard[0m  [01;34mcmd[0m   [01;34mdisk[0m    [01;34mdts[0m      [01;34mexamples[0m  generated_defconfig  [01;34mlib[0m      [01;34mscripts[0m  [01;34mtest[0m    [01;32mu-boot[0m  u-boot.bin        u-boot.lds  u-boot.srec
+[?2004h]0;heet@heet-HP-ProBook-445-G8-Notebook-PC: ~/Documents/yocto-introduction-course/02-uboot/build[01;32mheet@heet-HP-ProBook-445-G8-Notebook-PC[00m:[01;34m~/Documents/yocto-introduction-course/02-uboot/build[00m$ cp u-boot.n[Kbin ../final_binaries/
+[?2004l[?2004h]0;heet@heet-HP-ProBook-445-G8-Notebook-PC: ~/Documents/yocto-introduction-course/02-uboot/build[01;32mheet@heet-HP-ProBook-445-G8-Notebook-PC[00m:[01;34m~/Documents/yocto-introduction-course/02-uboot/build[00m$ cd dts
+[?2004l[?2004h]0;heet@heet-HP-ProBook-445-G8-Notebook-PC: ~/Documents/yocto-introduction-course/02-uboot/build/dts[01;32mheet@heet-HP-ProBook-445-G8-Notebook-PC[00m:[01;34m~/Documents/yocto-introduction-course/02-uboot/build/dts[00m$ ls
+[?2004ldt.dtb
+[?2004h]0;heet@heet-HP-ProBook-445-G8-Notebook-PC: ~/Documents/yocto-introduction-course/02-uboot/build/dts[01;32mheet@heet-HP-ProBook-445-G8-Notebook-PC[00m:[01;34m~/Documents/yocto-introduction-course/02-uboot/build/dts[00m$ cp dt.dtb ../../final_binaries/
+[?2004l[?2004h]0;heet@heet-HP-ProBook-445-G8-Notebook-PC: ~/Documents/yocto-introduction-course/02-uboot/build/dts[01;32mheet@heet-HP-ProBook-445-G8-Notebook-PC[00m:[01;34m~/Documents/yocto-introduction-course/02-uboot/build/dts[00m$ cd ../../final_binaries/
+[?2004l[?2004h]0;heet@heet-HP-ProBook-445-G8-Notebook-PC: ~/Documents/yocto-introduction-course/02-uboot/final_binaries[01;32mheet@heet-HP-ProBook-445-G8-Notebook-PC[00m:[01;34m~/Documents/yocto-introduction-course/02-uboot/final_binaries[00m$ ls
+[?2004ldt.dtb  u-boot.bin
+[?2004h]0;heet@heet-HP-ProBook-445-G8-Notebook-PC: ~/Documents/yocto-introduction-course/02-uboot/final_binaries[01;32mheet@heet-HP-ProBook-445-G8-Notebook-PC[00m:[01;34m~/Documents/yocto-introduction-course/02-uboot/final_binaries[00m$ [7mqemu-system-aarch64 -machine virt -nographic -cpu cortex-a57 -bios u-boot.bin[27mqemu-system-aarch64 -machine virt -nographic -cpu cortex-a57 -bios u-boot.bin
+[?2004l
+
+U-Boot 2026.10 (Dec 10 2026 - 12:42:19 +0530)
+
+DRAM:  128 MiB
+using memory 0x4644f000-0x4748f000 for malloc()
+Core:  51 devices, 14 uclasses, devicetree: board
+Flash: 64 MiB
+Loading Environment from Flash...*** Warning - bad CRC, using default environment
+
+In:    serial,usbkbd
+Out:   serial,vidconsole
+Err:   serial,vidconsole
+No USB controllers found
+Net:   eth0: virtio-net#32
+[?25h
+[2KHit any key to stop autoboot: 2[2KHit any key to stop autoboot: 1[2KHit any key to stop autoboot: 0
+Scanning for bootflows in all bootdevs
+Seq  Method       State   Uclass    Part  Name                      Filename
+---  -----------  ------  --------  ----  ------------------------  ----------------
+Scanning global bootmeth 'efi_mgr':
+7[r[999;999H[6n8Cannot persist EFI variables without system partition
+Missing TPMv2 device for EFI_TCG_PROTOCOL
+Missing RNG device for EFI_RNG_PROTOCOL
+Scanning bootdev 'fw-cfg@9020000.bootdev':
+fatal: no kernel available
+scanning bus for devices...
+Scanning bootdev 'virtio-net#32.bootdev':
+BOOTP broadcast 1
+DHCP client bound to address 10.0.2.15 (1 ms)
+*** Warning: no boot file name; using '0A00020F.img'
+Using virtio-net#32 device
+TFTP from server 10.0.2.2; our IP address is 10.0.2.15
+Filename '0A00020F.img'.
+Load address: 0x40400000
+Loading: *
+TFTP error: 'Access violation' (2)
+Not retrying...
+No more bootdevs
+---  -----------  ------  --------  ----  ------------------------  ----------------
+(0 bootflows, 0 valid)
+=> printev nv
+arch=arm
+baudrate=115200
+board=qemu-arm
+board_name=qemu-arm
+boot_targets=qfw usb scsi virtio nvme dhcp
+bootcmd=bootflow scan -lb
+bootdelay=2
+bootp_arch=b
+bootp_vci=PXEClient:Arch:0000b:UNDI:003000
+cpu=armv8
+ethact=virtio-net#32
+ethaddr=52:54:00:12:34:56
+fdt_addr=0x40000000
+fdtcontroladdr=4634ed80
+kernel_addr_r=0x40400000
+loadaddr=0x40200000
+preboot=usb start
+pxefile_addr_r=0x40300000
+ramdisk_addr_r=0x44000000
+scriptaddr=0x40200000
+stderr=serial,vidconsole
+stdin=serial,usbkbd
+stdout=serial,vidconsole
+usb_ignorelist=0x1050:*,
+vendor=emulation
+
+Environment size: 548/262140 bytes
+=> => fdt addr $fdtcontroladdr=> fdt print / model=> fdt print / compatible
+Unknown command '=>' - try 'help'
+=> => fdt addr $fdtcontroladdr
+Unknown command '=>' - try 'help'
+=> => fdt print / model
+Unknown command '=>' - try 'help'
+=> => fdt print / compatible
+Unknown command '=>' - try 'help'
+=> fdt addr $fdtcontroladdr
+Working FDT set to 4634ed80
+=> fdt print / model
+model = "linux,dummy-virt"
+=> fdt print / compatible
+compatible = "linux,dummy-virt"
+=> dm tree
+ Class     Seq    Probed  Driver                Name
+-----------------------------------------------------------
+ root          0  [ + ]   root_driver           root_driver
+ rsa_mod_ex    0  [   ]   mod_exp_sw            |-- mod_exp_sw
+ firmware      0  [ + ]   psci                  |-- psci
+ sysreset      0  [   ]   psci-sysreset         |   `-- psci-sysreset
+ simple_bus    0  [   ]   simple_bus            |-- platform-bus@c000000
+ qfw           0  [ + ]   qfw_mmio              |-- fw-cfg@9020000
+ bootdev       0  [ + ]   qfw_bootdev           |   `-- fw-cfg@9020000.bootdev
+ virtio        0  [   ]   virtio-mmio           |-- virtio_mmio@a000000
+ virtio        1  [   ]   virtio-mmio           |-- virtio_mmio@a000200
+ virtio        2  [   ]   virtio-mmio           |-- virtio_mmio@a000400
+ virtio        3  [   ]   virtio-mmio           |-- virtio_mmio@a000600
+ virtio        4  [   ]   virtio-mmio           |-- virtio_mmio@a000800
+ virtio        5  [   ]   virtio-mmio           |-- virtio_mmio@a000a00
+ virtio        6  [   ]   virtio-mmio           |-- virtio_mmio@a000c00
+ virtio        7  [   ]   virtio-mmio           |-- virtio_mmio@a000e00
+ virtio        8  [   ]   virtio-mmio           |-- virtio_mmio@a001000
+ virtio        9  [   ]   virtio-mmio           |-- virtio_mmio@a001200
+ virtio       10  [   ]   virtio-mmio           |-- virtio_mmio@a001400
+ virtio       11  [   ]   virtio-mmio           |-- virtio_mmio@a001600
+ virtio       12  [   ]   virtio-mmio           |-- virtio_mmio@a001800
+ virtio       13  [   ]   virtio-mmio           |-- virtio_mmio@a001a00
+ virtio       14  [   ]   virtio-mmio           |-- virtio_mmio@a001c00
+ virtio       15  [   ]   virtio-mmio           |-- virtio_mmio@a001e00
+ virtio       16  [   ]   virtio-mmio           |-- virtio_mmio@a002000
+ virtio       17  [   ]   virtio-mmio           |-- virtio_mmio@a002200
+ virtio       18  [   ]   virtio-mmio           |-- virtio_mmio@a002400
+ virtio       19  [   ]   virtio-mmio           |-- virtio_mmio@a002600
+ virtio       20  [   ]   virtio-mmio           |-- virtio_mmio@a002800
+ virtio       21  [   ]   virtio-mmio           |-- virtio_mmio@a002a00
+ virtio       22  [   ]   virtio-mmio           |-- virtio_mmio@a002c00
+ virtio       23  [   ]   virtio-mmio           |-- virtio_mmio@a002e00
+ virtio       24  [   ]   virtio-mmio           |-- virtio_mmio@a003000
+ virtio       25  [   ]   virtio-mmio           |-- virtio_mmio@a003200
+ virtio       26  [   ]   virtio-mmio           |-- virtio_mmio@a003400
+ virtio       27  [   ]   virtio-mmio           |-- virtio_mmio@a003600
+ virtio       28  [   ]   virtio-mmio           |-- virtio_mmio@a003800
+ virtio       29  [   ]   virtio-mmio           |-- virtio_mmio@a003a00
+ virtio       30  [   ]   virtio-mmio           |-- virtio_mmio@a003c00
+ virtio       31  [   ]   virtio-mmio           |-- virtio_mmio@a003e00
+ pci           0  [ + ]   pci_generic_ecam      |-- pcie@10000000
+ pci_generi    0  [   ]   pci_generic_drv       |   |-- pci_0:0.0
+ virtio       32  [ + ]   virtio-pci.l          |   `-- virtio-pci.l#0
+ ethernet      0  [ + ]   virtio-net            |       `-- virtio-net#32
+ bootdev       1  [ + ]   eth_bootdev           |           `-- virtio-net#32.bootdev
+ rtc           0  [   ]   rtc-pl031             |-- pl031@9010000
+ serial        0  [ + ]   serial_pl01x          |-- pl011@9000000
+ mtd           0  [ + ]   cfi_flash             |-- flash@0
+ bootstd       0  [ + ]   bootstd_drv           |-- bootstd
+ bootmeth      0  [ + ]   bootmeth_extlinux     |   |-- extlinux
+ bootmeth      1  [ + ]   bootmeth_script       |   |-- script
+ bootmeth      2  [ + ]   bootmeth_efi_mgr      |   |-- efi_mgr
+ bootmeth      3  [ + ]   bootmeth_efi          |   |-- efi
+ bootmeth      4  [ + ]   bootmeth_qfw          |   |-- qfw
+ bootmeth      5  [ + ]   bootmeth_pxe          |   |-- pxe
+ bootmeth      6  [   ]   vbe_simple            |   `-- vbe_simple
+ efi           0  [   ]   EFI block driver      `-- efi
+=> bdinfo
+boot_params = 0x0000000000000000
+DRAM bank   = 0x0000000000000000
+-> start    = 0x0000000040000000
+-> size     = 0x0000000008000000
+flashstart  = 0x0000000000000000
+flashsize   = 0x0000000004000000
+flashoffset = 0x000000000016ead0
+baudrate    = 115200 bps
+relocaddr   = 0x000000004748f000
+reloc off   = 0x000000004748f000
+Build       = 64-bit
+current eth = virtio-net#32
+ethaddr     = 52:54:00:12:34:56
+IP addr     = <NULL>
+fdt_blob    = 0x000000004634ed80
+lmb_dump_all:
+ memory.count = 0x1
+ memory[0]	[0x40000000-0x47ffffff], 0x8000000 bytes, flags: none
+ reserved.count = 0x3
+ reserved[0]	[0x45000000-0x45000fff], 0x1000 bytes, flags: no-notify, no-overwrite
+ reserved[1]	[0x4532dff0-0x47dfffff], 0x2ad2010 bytes, flags: no-overwrite
+ reserved[2]	[0x47fd5000-0x47ffffff], 0x2b000 bytes, flags: no-notify, no-overwrite
+devicetree  = board
+serial addr = 0x0000000009000000
+ width      = 0x0000000000000004
+ shift      = 0x0000000000000002
+ offset     = 0x0000000000000000
+ clock      = 0x0000000000000000
+arch_number = 0x0000000000000000
+TLB addr    = 0x0000000047de0000
+irq_sp      = 0x000000004632dff0
+sp start    = 0x000000004632dff0
+Early malloc usage: e88 / 2000
+=> exit
+exit not allowed from main input shell.
+=> exi   x QEMU: Terminated
+[?2004h]0;heet@heet-HP-ProBook-445-G8-Notebook-PC: ~/Documents/yocto-introduction-course/02-uboot/final_binaries[01;32mheet@heet-HP-ProBook-445-G8-Notebook-PC[00m:[01;34m~/Documents/yocto-introduction-course/02-uboot/final_binaries[00m$ exit
+[?2004lexit
+
+Script done on 2026-12-10 12:47:27+05:30 [COMMAND_EXIT_CODE="0"]
