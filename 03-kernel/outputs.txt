@@ -1,0 +1,8 @@
+$ uname -a
+Linux (none) 6.18.68-v8-DarkPro+ #1 SMP PREEMPT Sat Dec 19 20:23:21 IST 2026 aarch64 GNU/Linux
+
+$ cat /proc/version
+Linux version 6.18.68-v8-DarkPro+ (heet@heet-HP-ProBook-445-G8-Notebook-PC) (aarch64-linux-gcc.br_real (toolchains.bootlin.com 2026.08-1) 15.3.0, GNU ld (GNU Binutils) 2.45.1) #1 SMP PREEMPT Sat Dec 19 20:23:21 IST 2026
+
+$ cat /proc/cmdline
+console=ttyAMA0 rdinit=/init
